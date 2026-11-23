@@ -32,8 +32,10 @@ export default function PorcelainTilesPage() {
 
   const tileItems = useMemo(() => {
     const tiles = catalog.filter((item) => item.category === 'porcelain-tile');
-    return tiles.length > 0 ? tiles : catalog;
-  }, [catalog]);
+    const pool = tiles.length > 0 ? tiles : catalog;
+    if (selectedFormat === 'all') return pool;
+    return pool.filter((item) => item.dimensions.some((d) => d.startsWith(selectedFormat)));
+  }, [catalog, selectedFormat]);
 
   // Simple Tile Packaging Calculator State
   const [tileSqFt, setTileSqFt] = useState<number>(180);

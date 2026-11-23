@@ -92,16 +92,6 @@ export function InCommonNav({
     });
   };
 
-  const openVisualizerWip = () => {
-    setWipModal({
-      open: true,
-      title: 'Website Updates',
-      subtitle: 'Perspective Room Visualizer Studio',
-      description:
-        'WE ARE CURRENTLY CALIBRATING OUR IN-BROWSER 3D SURFACE VISUALIZER AND PERSPECTIVE HOMOGRAPHY STUDIO. WE APOLOGIZE FOR ANY TEMPORARY INCONVENIENCE. THE INTERACTIVE STUDIO WILL BE ACCESSIBLE SHORTLY. IN THE MEANTIME, OUR ATELIER CONSULTANTS ARE AVAILABLE FOR DIRECT 1-ON-1 DIGITAL REVIEWS.',
-    });
-  };
-
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ease-[0.16,1,0.3,1] ${
@@ -297,12 +287,10 @@ export function InCommonNav({
                         </span>
                       </button>
 
-                      {/* Tool 2: Visualizer (WIP Trigger) */}
-                      <button
-                        onClick={() => {
-                          setActiveDropdown(null);
-                          openVisualizerWip();
-                        }}
+                      {/* Tool 2: Room Visualizer */}
+                      <Link
+                        href="/visualizer"
+                        onClick={() => setActiveDropdown(null)}
                         className="w-full text-left group block py-2.5 px-3 hover:bg-[#1A1A1A]/[0.03] transition-colors cursor-pointer"
                       >
                         <div className="flex items-center justify-between">
@@ -311,7 +299,7 @@ export function InCommonNav({
                           </span>
                           <span className="text-[9px] font-mono uppercase tracking-wider text-amber-800 font-medium">Preview</span>
                         </div>
-                      </button>
+                      </Link>
                     </div>
                   </div>
                 </motion.div>
@@ -407,16 +395,14 @@ export function InCommonNav({
                 >
                   <span>Takeoff Estimator</span>
                 </button>
-                <button
-                  onClick={() => {
-                    setMobileMenuOpen(false);
-                    openVisualizerWip();
-                  }}
+                <Link
+                  href="/visualizer"
+                  onClick={() => setMobileMenuOpen(false)}
                   className="py-1.5 text-left text-[#4A4642] hover:text-[#1A1A1A] flex items-center justify-between cursor-pointer"
                 >
                   <span>Room Visualizer 3D</span>
                   <span className="text-[9px] font-mono text-amber-700">Preview</span>
-                </button>
+                </Link>
               </div>
             )}
           </div>
