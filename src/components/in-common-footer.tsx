@@ -42,11 +42,11 @@ export function InCommonFooter({
           {/* Brand Info (5 cols) */}
           <div className="lg:col-span-5 space-y-4">
             <Link href="/" className="inline-block group">
-              <h4 className="text-3xl sm:text-4xl font-serif font-normal tracking-tight text-[#1A1A1A] group-hover:text-amber-800 transition-colors">
+              <h4 className="text-3xl sm:text-4xl font-serif font-normal tracking-tight text-[#1A1A1A] group-hover:text-bronze transition-colors">
                 Carrara <span className="italic font-light">&amp; Clay</span>
               </h4>
             </Link>
-            <span className="text-[11px] uppercase tracking-[0.25em] text-[#8C827A] font-sans font-medium block">
+            <span className="text-[11px] uppercase tracking-[0.25em] text-[#766A60] font-sans font-medium block">
               Architectural Surfaces Atelier
             </span>
             <p className="text-sm text-[#6C6863] max-w-md leading-relaxed font-normal">
@@ -61,19 +61,19 @@ export function InCommonFooter({
             </span>
             <a
               href="mailto:concierge@carraraclay.com"
-              className="text-[#1A1A1A] hover:text-amber-800 transition-colors font-medium flex items-center gap-2"
+              className="text-[#1A1A1A] hover:text-bronze transition-colors font-medium flex items-center gap-2"
             >
-              <Mail className="w-3.5 h-3.5 text-amber-800" />
+              <Mail className="w-3.5 h-3.5 text-bronze" />
               <span>concierge@carraraclay.com</span>
             </a>
             <a
               href="tel:18005557522"
               className="hover:text-[#1A1A1A] transition-colors flex items-center gap-2 pt-0.5"
             >
-              <Phone className="w-3.5 h-3.5 text-amber-800" />
+              <Phone className="w-3.5 h-3.5 text-bronze" />
               <span>+1 (800) 555-SLAB (7522)</span>
             </a>
-            <p className="text-xs text-[#8C827A] pt-1 leading-relaxed">
+            <p className="text-xs text-[#766A60] pt-1 leading-relaxed">
               Inquiries and consultations answered within one business day.
             </p>
           </div>
@@ -91,7 +91,7 @@ export function InCommonFooter({
                 whileHover={{ y: -2 }}
                 whileTap={{ scale: 0.97 }}
                 onClick={() => onOpenBookCall({ service: 'Sample Swatch Request' })}
-                className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] font-medium text-[#1A1A1A] py-1 border-b border-[#1A1A1A] hover:text-amber-800 hover:border-amber-800 transition-colors cursor-pointer"
+                className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] font-medium text-[#1A1A1A] py-1 border-b border-[#1A1A1A] hover:text-bronze hover:border-bronze transition-colors cursor-pointer"
               >
                 <span>Request Swatches</span>
               </motion.button>
@@ -131,7 +131,7 @@ export function InCommonFooter({
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="Enter email address"
                   required
-                  className="flex-1 px-3.5 py-2.5 text-sm text-[#1A1A1A] placeholder-[#8C827A] focus:outline-none"
+                  className="flex-1 px-3.5 py-2.5 text-sm text-[#1A1A1A] placeholder-[#766A60] focus:outline-none"
                 />
                 <motion.button
                   whileHover={{ scale: 1.02 }}
@@ -148,7 +148,7 @@ export function InCommonFooter({
                   <span>Thank you for subscribing. We will be in touch with new collections.</span>
                 </p>
               ) : (
-                <p className="text-xs text-[#8C827A] pt-0.5">
+                <p className="text-xs text-[#766A60] pt-0.5">
                   Direct trade communications. Zero promotional noise.
                 </p>
               )}
@@ -182,13 +182,13 @@ export function InCommonFooter({
               </Link>
               <Link
                 href="/porcelain-countertops"
-                className="block hover:text-[#1A1A1A] transition-colors text-xs text-[#8C827A] pt-1"
+                className="block hover:text-[#1A1A1A] transition-colors text-xs text-[#766A60] pt-1"
               >
                 Porcelain Countertops
               </Link>
               <Link
                 href="/porcelain-tiles"
-                className="block hover:text-[#1A1A1A] transition-colors text-xs text-[#8C827A]"
+                className="block hover:text-[#1A1A1A] transition-colors text-xs text-[#766A60]"
               >
                 Porcelain Tiles (600×1200mm)
               </Link>
@@ -265,7 +265,7 @@ export function InCommonFooter({
         </motion.div>
 
         {/* Bottom Bar: Clean Copyright & Legal */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-[11px] text-[#8C827A] gap-4 font-sans">
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-[11px] text-[#766A60] gap-4 font-sans">
           <p>© 2026 Carrara &amp; Clay. Architectural Surfaces &amp; Slabs. All rights reserved.</p>
           <div className="flex items-center space-x-6 text-[11px]">
             <span className="hover:text-[#1A1A1A] cursor-pointer transition-colors">Privacy Policy</span>

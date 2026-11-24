@@ -110,7 +110,7 @@ export default function ContactPage() {
             transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
             className="mb-8"
           >
-            <div className="flex items-center space-x-2 text-[10px] uppercase tracking-[0.25em] text-[#8C827A] font-medium font-sans mb-3">
+            <div className="flex items-center space-x-2 text-[11px] uppercase tracking-[0.25em] text-[#766A60] font-medium font-sans mb-3">
               <Link href="/" className="hover:text-[#1A1A1A] transition-colors">
                 Home
               </Link>
@@ -118,12 +118,12 @@ export default function ContactPage() {
               <span className="text-[#1A1A1A]">Contact</span>
             </div>
 
-            <div className="text-xs uppercase tracking-[0.25em] text-amber-800 font-sans font-medium mb-2">
+            <div className="text-xs uppercase tracking-[0.25em] text-bronze font-sans font-medium mb-2">
               Customer Support &amp; Consultations
             </div>
 
             <h1 className="text-4xl sm:text-6xl md:text-7xl font-serif font-normal tracking-tight text-[#1A1A1A] leading-[1.05]">
-              Contact <span className="italic font-light text-amber-900">Carrara &amp; Clay</span>
+              Contact <span className="italic font-light text-bronze-deep">Carrara &amp; Clay</span>
             </h1>
 
             <p className="mt-4 text-[#6C6863] text-base sm:text-lg max-w-3xl font-light leading-relaxed">
@@ -155,11 +155,11 @@ export default function ContactPage() {
                   animate={{ opacity: 1, scale: 1 }}
                   className="py-12 text-center space-y-5"
                 >
-                  <div className="w-16 h-16 bg-amber-50 text-amber-900 border border-amber-200/60 rounded-full mx-auto flex items-center justify-center">
+                  <div className="w-16 h-16 bg-bronze/10 text-bronze-deep border border-bronze/30 rounded-full mx-auto flex items-center justify-center">
                     <CheckCircle2 className="w-8 h-8" />
                   </div>
                   <div>
-                    <span className="text-[11px] uppercase tracking-[0.25em] text-amber-800 font-medium font-sans">
+                    <span className="text-[11px] uppercase tracking-[0.25em] text-bronze font-medium font-sans">
                       Reference #{submittedData.quoteId}
                     </span>
                     <h3 className="text-3xl font-serif font-normal text-[#1A1A1A] mt-1">
@@ -204,7 +204,7 @@ export default function ContactPage() {
                         value={fullName}
                         onChange={(e) => setFullName(e.target.value)}
                         placeholder="e.g. Julian Vance"
-                        className="w-full bg-[#FAF8F5] border border-[#E8E4DC] px-4 py-3 text-sm text-[#1A1A1A] placeholder-[#8C827A] focus:outline-none focus:border-[#1A1A1A] transition-colors"
+                        className="w-full bg-[#FAF8F5] border border-[#E8E4DC] px-4 py-3 text-sm text-[#1A1A1A] placeholder-[#766A60] focus:outline-none focus:border-[#1A1A1A] transition-colors"
                       />
                     </div>
 
@@ -239,7 +239,7 @@ export default function ContactPage() {
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder="julian@architecturestudio.com"
-                        className="w-full bg-[#FAF8F5] border border-[#E8E4DC] px-4 py-3 text-sm text-[#1A1A1A] placeholder-[#8C827A] focus:outline-none focus:border-[#1A1A1A] transition-colors"
+                        className="w-full bg-[#FAF8F5] border border-[#E8E4DC] px-4 py-3 text-sm text-[#1A1A1A] placeholder-[#766A60] focus:outline-none focus:border-[#1A1A1A] transition-colors"
                       />
                     </div>
 
@@ -253,7 +253,7 @@ export default function ContactPage() {
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
                         placeholder="+1 (555) 000-0000"
-                        className="w-full bg-[#FAF8F5] border border-[#E8E4DC] px-4 py-3 text-sm text-[#1A1A1A] placeholder-[#8C827A] focus:outline-none focus:border-[#1A1A1A] transition-colors"
+                        className="w-full bg-[#FAF8F5] border border-[#E8E4DC] px-4 py-3 text-sm text-[#1A1A1A] placeholder-[#766A60] focus:outline-none focus:border-[#1A1A1A] transition-colors"
                       />
                     </div>
                   </div>
@@ -307,7 +307,7 @@ export default function ContactPage() {
                         value={estimatedSqFt}
                         onChange={(e) => setEstimatedSqFt(e.target.value)}
                         placeholder="55"
-                        className="w-full bg-[#FAF8F5] border border-[#E8E4DC] px-4 py-3 text-sm text-[#1A1A1A] placeholder-[#8C827A] focus:outline-none focus:border-[#1A1A1A] transition-colors"
+                        className="w-full bg-[#FAF8F5] border border-[#E8E4DC] px-4 py-3 text-sm text-[#1A1A1A] placeholder-[#766A60] focus:outline-none focus:border-[#1A1A1A] transition-colors"
                       />
                     </div>
 
@@ -320,7 +320,7 @@ export default function ContactPage() {
                         value={zipCode}
                         onChange={(e) => setZipCode(e.target.value)}
                         placeholder="e.g. 78701 or Austin, TX"
-                        className="w-full bg-[#FAF8F5] border border-[#E8E4DC] px-4 py-3 text-sm text-[#1A1A1A] placeholder-[#8C827A] focus:outline-none focus:border-[#1A1A1A] transition-colors"
+                        className="w-full bg-[#FAF8F5] border border-[#E8E4DC] px-4 py-3 text-sm text-[#1A1A1A] placeholder-[#766A60] focus:outline-none focus:border-[#1A1A1A] transition-colors"
                       />
                     </div>
                   </div>
@@ -335,7 +335,7 @@ export default function ContactPage() {
                       value={message}
                       onChange={(e) => setMessage(e.target.value)}
                       placeholder="Specify island dimensions, waterfall edge returns, target installation dates, or request custom bookmatched lot numbers..."
-                      className="w-full bg-[#FAF8F5] border border-[#E8E4DC] px-4 py-3 text-sm text-[#1A1A1A] placeholder-[#8C827A] focus:outline-none focus:border-[#1A1A1A] transition-colors"
+                      className="w-full bg-[#FAF8F5] border border-[#E8E4DC] px-4 py-3 text-sm text-[#1A1A1A] placeholder-[#766A60] focus:outline-none focus:border-[#1A1A1A] transition-colors"
                     />
                   </div>
 
@@ -358,7 +358,7 @@ export default function ContactPage() {
                         </>
                       )}
                     </motion.button>
-                    <p className="text-[11px] text-[#8C827A] text-center mt-3 font-normal">
+                    <p className="text-[11px] text-[#766A60] text-center mt-3 font-normal">
                       We reply within one business day. No spam, no unsolicited calls.
                     </p>
                   </div>
@@ -376,7 +376,7 @@ export default function ContactPage() {
               {/* Concierge Desk 1: Direct Trade & Orders Line */}
               <div className="bg-white border border-[#1A1A1A]/10 p-8 shadow-sm space-y-6">
                 <div>
-                  <div className="text-[10px] uppercase tracking-[0.25em] text-amber-800 font-sans font-medium mb-1">
+                  <div className="text-[11px] uppercase tracking-[0.25em] text-bronze font-sans font-medium mb-1">
                     Direct Concierge
                   </div>
                   <h3 className="text-2xl font-serif font-normal text-[#1A1A1A]">
@@ -387,36 +387,36 @@ export default function ContactPage() {
                 <div className="space-y-4 text-sm text-[#6C6863]">
                   <a
                     href="mailto:concierge@carraraclay.com"
-                    className="flex items-center gap-3 text-[#1A1A1A] hover:text-amber-800 transition-colors group"
+                    className="flex items-center gap-3 text-[#1A1A1A] hover:text-bronze transition-colors group"
                   >
-                    <div className="w-9 h-9 rounded-full bg-[#FAF8F5] border border-[#E8E4DC] flex items-center justify-center text-amber-800 group-hover:border-[#1A1A1A] transition-colors shrink-0">
+                    <div className="w-9 h-9 rounded-full bg-[#FAF8F5] border border-[#E8E4DC] flex items-center justify-center text-bronze group-hover:border-[#1A1A1A] transition-colors shrink-0">
                       <Mail className="w-4 h-4" />
                     </div>
                     <div>
-                      <span className="text-[10px] uppercase tracking-wider text-[#8C827A] block">Email Inquiries</span>
+                      <span className="text-[11px] uppercase tracking-wider text-[#766A60] block">Email Inquiries</span>
                       <span className="font-medium text-sm text-[#1A1A1A]">concierge@carraraclay.com</span>
                     </div>
                   </a>
 
                   <a
                     href="tel:18005557522"
-                    className="flex items-center gap-3 text-[#1A1A1A] hover:text-amber-800 transition-colors group"
+                    className="flex items-center gap-3 text-[#1A1A1A] hover:text-bronze transition-colors group"
                   >
-                    <div className="w-9 h-9 rounded-full bg-[#FAF8F5] border border-[#E8E4DC] flex items-center justify-center text-amber-800 group-hover:border-[#1A1A1A] transition-colors shrink-0">
+                    <div className="w-9 h-9 rounded-full bg-[#FAF8F5] border border-[#E8E4DC] flex items-center justify-center text-bronze group-hover:border-[#1A1A1A] transition-colors shrink-0">
                       <Phone className="w-4 h-4" />
                     </div>
                     <div>
-                      <span className="text-[10px] uppercase tracking-wider text-[#8C827A] block">Toll-Free Phone</span>
+                      <span className="text-[11px] uppercase tracking-wider text-[#766A60] block">Toll-Free Phone</span>
                       <span className="font-medium text-sm text-[#1A1A1A]">+1 (800) 555-SLAB (7522)</span>
                     </div>
                   </a>
 
                   <div className="flex items-center gap-3">
-                    <div className="w-9 h-9 rounded-full bg-[#FAF8F5] border border-[#E8E4DC] flex items-center justify-center text-amber-800 shrink-0">
+                    <div className="w-9 h-9 rounded-full bg-[#FAF8F5] border border-[#E8E4DC] flex items-center justify-center text-bronze shrink-0">
                       <Clock className="w-4 h-4" />
                     </div>
                     <div>
-                      <span className="text-[10px] uppercase tracking-wider text-[#8C827A] block">Hours</span>
+                      <span className="text-[11px] uppercase tracking-wider text-[#766A60] block">Hours</span>
                       <span className="text-xs text-[#1A1A1A] font-medium">Monday – Saturday: 7:00 AM – 7:00 PM EST</span>
                     </div>
                   </div>
@@ -457,7 +457,7 @@ export default function ContactPage() {
 
               {/* Concierge Desk 3: Safe Freight & Delivery */}
               <div className="border border-[#1A1A1A]/10 bg-white p-8 space-y-4">
-                <div className="flex items-center gap-2 text-amber-800 text-xs uppercase tracking-[0.2em] font-medium font-sans">
+                <div className="flex items-center gap-2 text-bronze text-xs uppercase tracking-[0.2em] font-medium font-sans">
                   <ShieldCheck className="w-4 h-4" />
                   <span>Direct Delivery</span>
                 </div>
@@ -481,7 +481,7 @@ export default function ContactPage() {
           >
             <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
               <div>
-                <div className="text-[11px] uppercase tracking-[0.25em] text-amber-800 font-sans font-medium mb-2">
+                <div className="text-[11px] uppercase tracking-[0.25em] text-bronze font-sans font-medium mb-2">
                   Technical Specifications
                 </div>
                 <h3 className="text-3xl sm:text-4xl font-serif font-normal text-[#1A1A1A] tracking-tight">

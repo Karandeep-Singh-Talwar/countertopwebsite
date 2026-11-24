@@ -60,7 +60,7 @@ export function CategoriesOverview({
               Architectural Collections
             </div>
             <h2 className="text-4xl sm:text-5xl md:text-6xl font-serif font-normal tracking-tight text-[#1A1A1A] leading-[1.05]">
-              Surfaces by <span className="italic font-light text-amber-800">Application</span>
+              Surfaces by <span className="italic font-light text-bronze">Application</span>
             </h2>
           </div>
 
@@ -78,7 +78,7 @@ export function CategoriesOverview({
               whileInView={{ opacity: 1, y: 0, scale: 1 }}
               viewport={{ once: true, margin: '-40px' }}
               transition={{ duration: 0.8, delay: idx * 0.15, ease: [0.16, 1, 0.3, 1] }}
-              whileHover={{ y: -6 }}
+              whileHover={{ y: -2 }}
               className="group flex flex-col justify-between"
             >
               <div>
@@ -92,18 +92,18 @@ export function CategoriesOverview({
                     alt={cat.title}
                     fill
                     sizes="(max-width: 1024px) 100vw, 33vw"
-                    className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
+                    className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                   />
                   <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-500" />
                 </Link>
 
                 {/* Editorial Metadata & Typography floating naturally */}
                 <div className="pt-8">
-                  <h3 className="text-2xl sm:text-3xl font-serif font-normal tracking-tight text-[#1A1A1A] mb-2 group-hover:text-amber-800 transition-colors">
+                  <h3 className="text-2xl sm:text-3xl font-serif font-normal tracking-tight text-[#1A1A1A] mb-2 group-hover:text-bronze transition-colors">
                     <Link href={cat.href}>{cat.title}</Link>
                   </h3>
 
-                  <p className="text-[11px] uppercase tracking-[0.2em] text-[#8C827A] font-medium mb-4">
+                  <p className="text-[11px] uppercase tracking-[0.2em] text-[#766A60] font-medium mb-4">
                     {cat.tagline}
                   </p>
 
@@ -117,7 +117,7 @@ export function CategoriesOverview({
               <div className="pt-2 flex items-center justify-end">
                 <Link
                   href={cat.href}
-                  className="inline-flex items-center text-xs uppercase tracking-[0.2em] font-medium text-[#1A1A1A] hover:text-amber-800 group/link py-1 border-b border-[#1A1A1A]/30 hover:border-[#1A1A1A] transition-colors cursor-pointer"
+                  className="inline-flex items-center text-xs uppercase tracking-[0.2em] font-medium text-[#1A1A1A] hover:text-bronze group/link py-1 border-b border-[#1A1A1A]/30 hover:border-[#1A1A1A] transition-colors cursor-pointer"
                 >
                   <span>Explore Collection</span>
                 </Link>

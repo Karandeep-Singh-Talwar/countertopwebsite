@@ -241,7 +241,7 @@ export function SurfaceControls({ surfaces, selectedIds, products, onSelect, onS
                 <div>
                   <div className="flex items-center justify-between text-[11px] uppercase tracking-[0.15em] text-[#6C6863] mb-1.5 font-mono">
                     <span>Grout Color</span>
-                    <span className="text-amber-800 font-sans normal-case text-[11px]">
+                    <span className="text-bronze font-sans normal-case text-[11px]">
                       {GROUT_COLORS.find((c) => c.hex === (lead.groutColor ?? '#808080'))?.name ?? 'Custom'}
                     </span>
                   </div>
@@ -253,7 +253,7 @@ export function SurfaceControls({ surfaces, selectedIds, products, onSelect, onS
                         title={gc.name}
                         className={`w-7 h-7 rounded-full border cursor-pointer transition-transform ${
                           (lead.groutColor ?? '#808080').toLowerCase() === gc.hex.toLowerCase()
-                            ? 'ring-2 ring-amber-800 scale-110 border-white'
+                            ? 'ring-2 ring-bronze scale-110 border-white'
                             : 'border-black/20 hover:scale-105'
                         }`}
                         style={{ backgroundColor: gc.hex }}

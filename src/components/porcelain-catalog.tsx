@@ -105,11 +105,11 @@ export function PorcelainCatalog({
         {/* Section Header: Open & Borderless */}
         <div className="mb-16 pb-8 border-b border-[#1A1A1A]/10">
           <div className="max-w-3xl">
-            <div className="text-xs uppercase tracking-[0.25em] text-[#6C6863] mb-3 font-mono">
+            <div className="text-xs uppercase tracking-[0.25em] text-[#6C6863] mb-3 font-sans tabular-nums">
               Architectural Vitrified Collection
             </div>
             <h2 className="text-4xl sm:text-5xl md:text-6xl font-serif font-normal tracking-tight text-[#1A1A1A] leading-[1.05]">
-              High Gloss Vitrified <span className="italic font-light text-amber-800">Porcelain Slabs</span>
+              High Gloss Vitrified <span className="italic font-light text-bronze">Porcelain Slabs</span>
             </h2>
             <p className="mt-4 text-[#6C6863] text-base sm:text-lg font-normal leading-relaxed">
               600×1200mm (24×48 in) monolithic 9mm porcelain slabs. Engineered for kitchen countertops, island waterfalls, backsplashes, and unbroken floor continuity.
@@ -134,7 +134,7 @@ export function PorcelainCatalog({
                 className={`py-1 relative transition-colors cursor-pointer ${
                   selectedPalette === tab.id
                     ? 'text-[#1A1A1A] font-medium'
-                    : 'text-[#8C827A] hover:text-[#1A1A1A]'
+                    : 'text-[#766A60] hover:text-[#1A1A1A]'
                 }`}
               >
                 <span>{tab.label}</span>
@@ -145,7 +145,7 @@ export function PorcelainCatalog({
             ))}
           </div>
 
-          <div className="text-xs text-[#8C827A] font-mono tracking-wider">
+          <div className="text-xs text-[#766A60] font-sans tabular-nums tracking-wider">
             Showing <span className="font-semibold text-[#1A1A1A]">{filteredMaterials.length}</span> curated vitrified designs
           </div>
         </div>
@@ -173,19 +173,19 @@ export function PorcelainCatalog({
                       alt={mat.name}
                       fill
                       sizes="(max-width: 1024px) 100vw, 33vw"
-                      className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
+                      className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                     />
                     <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-500" />
                   </div>
 
                   {/* Editorial Spec Caption: Clean, borderless, typography-driven */}
                   <div className="pt-6">
-                    <div className="flex items-center justify-between text-xs uppercase tracking-[0.2em] text-[#6C6863] mb-1.5 font-mono">
+                    <div className="flex items-center justify-between text-xs uppercase tracking-[0.2em] text-[#6C6863] mb-1.5 font-sans tabular-nums">
                       <span>9mm Vitrified Porcelain</span>
                       <span>{mat.randomFaces} Faces</span>
                     </div>
 
-                    <h3 className="text-2xl sm:text-3xl font-serif font-normal tracking-tight text-[#1A1A1A] mb-2 group-hover:text-amber-800 transition-colors">
+                    <h3 className="text-2xl sm:text-3xl font-serif font-normal tracking-tight text-[#1A1A1A] mb-2 group-hover:text-bronze transition-colors">
                       {mat.name}
                     </h3>
 
@@ -193,7 +193,7 @@ export function PorcelainCatalog({
                       {mat.description}
                     </p>
 
-                    <p className="text-xs text-amber-800 font-light italic">
+                    <p className="text-xs text-bronze font-light italic">
                       {mat.uspHighlight}
                     </p>
                   </div>
@@ -221,7 +221,7 @@ export function PorcelainCatalog({
           <div className="flex items-center gap-8">
             <button
               onClick={() => onOpenBookCall({ service: 'Sample Swatch Request', material: 'Full High Gloss Vitrified Porcelain Collection' })}
-              className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] font-medium text-[#1A1A1A] py-1 border-b border-[#1A1A1A] hover:text-amber-800 hover:border-amber-800 transition-colors cursor-pointer"
+              className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] font-medium text-[#1A1A1A] py-1 border-b border-[#1A1A1A] hover:text-bronze hover:border-bronze transition-colors cursor-pointer"
             >
               <Sparkles className="w-4 h-4" />
               <span>Request Swatches</span>
@@ -278,7 +278,7 @@ export function PorcelainCatalog({
 
                     {/* Top Indicator Badge */}
                     <div className="absolute top-4 left-4 z-10 flex items-center gap-2">
-                      <span className="text-[10px] uppercase tracking-[0.2em] px-2.5 py-1 bg-black/75 backdrop-blur-md text-amber-400 font-mono border border-white/10">
+                      <span className="text-[11px] uppercase tracking-[0.2em] px-2.5 py-1 bg-black/75 backdrop-blur-md text-champagne font-sans tabular-nums border border-white/10">
                         {currentModalImage?.type === 'face'
                           ? `Face ${currentModalImage.faceNum} of ${activeMaterial.randomFaces || galleryImages.filter((g) => g.type === 'face').length} · Continuous Vein`
                           : currentModalImage?.label}
@@ -287,7 +287,7 @@ export function PorcelainCatalog({
 
                     {/* Bottom Caption */}
                     <div className="absolute bottom-4 left-6 right-6 text-white pointer-events-none">
-                      <span className="text-[10px] uppercase tracking-[0.25em] text-amber-400 block mb-1 font-mono">
+                      <span className="text-[11px] uppercase tracking-[0.25em] text-champagne block mb-1 font-sans tabular-nums">
                         {activeMaterial.collection} Collection
                       </span>
                       <h4 className="text-2xl sm:text-3xl font-serif font-light tracking-tight">
@@ -302,7 +302,7 @@ export function PorcelainCatalog({
                   {/* Multi-Face Thumbnail & Navigation Strip */}
                   {galleryImages.length > 1 && (
                     <div className="bg-[#141414] border-t border-white/10 p-3 flex items-center gap-2 overflow-x-auto scrollbar-thin">
-                      <span className="text-[9px] uppercase tracking-[0.2em] text-stone-400 font-mono pl-1 pr-1 shrink-0">
+                      <span className="text-[10px] uppercase tracking-[0.2em] text-stone-400 font-sans tabular-nums pl-1 pr-1 shrink-0">
                         Views ({galleryImages.length}):
                       </span>
                       {galleryImages.map((img) => (
@@ -310,13 +310,13 @@ export function PorcelainCatalog({
                           key={img.id}
                           type="button"
                           onClick={() => setActiveFaceId(img.id)}
-                          className={`shrink-0 flex items-center gap-1.5 px-2.5 py-1 text-[11px] font-mono tracking-wider transition-all cursor-pointer border ${
+                          className={`shrink-0 flex items-center gap-1.5 px-2.5 py-1 text-[11px] font-sans tabular-nums tracking-wider transition-all cursor-pointer border ${
                             activeFaceId === img.id
-                              ? 'bg-amber-800 text-white border-amber-600 font-semibold shadow-sm'
+                              ? 'bg-bronze text-white border-bronze font-semibold shadow-sm'
                               : 'bg-white/5 text-stone-300 border-white/10 hover:bg-white/15 hover:text-white'
                           }`}
                         >
-                          {img.type === 'face' && <span className="w-1.5 h-1.5 rounded-full bg-amber-400 shrink-0" />}
+                          {img.type === 'face' && <span className="w-1.5 h-1.5 rounded-full bg-champagne shrink-0" />}
                           <span>{img.label}</span>
                         </button>
                       ))}
@@ -327,7 +327,7 @@ export function PorcelainCatalog({
                 {/* Right Spec Details: Clean, whitespace, hairlines */}
                 <div className="md:w-1/2 p-6 sm:p-8 md:p-10 overflow-y-auto space-y-6 text-[#1A1A1A]">
                   <div>
-                    <h5 className="text-[11px] uppercase tracking-[0.2em] text-[#8C827A] mb-2 font-mono">
+                    <h5 className="text-[11px] uppercase tracking-[0.2em] text-[#766A60] mb-2 font-sans tabular-nums">
                       Material Specification
                     </h5>
                     <p className="text-[14px] leading-relaxed text-[#59534E] font-light">
@@ -338,11 +338,11 @@ export function PorcelainCatalog({
                   {/* Random Faces Grid Preview */}
                   {galleryImages.some((g) => g.type === 'face') && (
                     <div className="pt-4 border-t border-[#1A1A1A]/10">
-                      <div className="flex items-center justify-between text-xs font-mono mb-2.5">
-                        <span className="text-[#8C827A] uppercase tracking-wider">
+                      <div className="flex items-center justify-between text-xs font-sans tabular-nums mb-2.5">
+                        <span className="text-[#766A60] uppercase tracking-wider">
                           Non-Repeating Faces ({activeMaterial.randomFaces} continuous):
                         </span>
-                        <span className="text-amber-800 font-medium text-[11px]">Click face to inspect</span>
+                        <span className="text-bronze font-medium text-[11px]">Click face to inspect</span>
                       </div>
                       <div className="grid grid-cols-4 gap-2">
                         {galleryImages
@@ -354,7 +354,7 @@ export function PorcelainCatalog({
                               onClick={() => setActiveFaceId(face.id)}
                               className={`group relative aspect-[3/4] overflow-hidden border transition cursor-pointer ${
                                 activeFaceId === face.id
-                                  ? 'border-amber-800 ring-2 ring-amber-800/40'
+                                  ? 'border-bronze ring-2 ring-bronze/40'
                                   : 'border-[#1A1A1A]/15 hover:border-[#1A1A1A]/50'
                               }`}
                             >
@@ -362,10 +362,10 @@ export function PorcelainCatalog({
                                 src={face.src}
                                 alt={face.label}
                                 fill
-                                className="object-cover object-center group-hover:scale-105 transition-transform"
+                                className="object-cover object-center group-hover:scale-[1.03] transition-transform"
                               />
                               <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent" />
-                              <span className="absolute bottom-0 inset-x-0 bg-black/80 text-[9px] text-white font-mono py-0.5 text-center">
+                              <span className="absolute bottom-0 inset-x-0 bg-black/80 text-[10px] text-white font-sans tabular-nums py-0.5 text-center">
                                 {face.label}
                               </span>
                             </button>
@@ -374,37 +374,37 @@ export function PorcelainCatalog({
                     </div>
                   )}
 
-                  <div className="space-y-2.5 pt-4 border-t border-[#1A1A1A]/10 text-xs font-mono">
+                  <div className="space-y-2.5 pt-4 border-t border-[#1A1A1A]/10 text-xs font-sans tabular-nums">
                     <div className="flex justify-between py-1 border-b border-[#1A1A1A]/5">
-                      <span className="text-[#8C827A]">Format:</span>
+                      <span className="text-[#766A60]">Format:</span>
                       <span className="text-[#1A1A1A] font-medium">{activeMaterial.dimensions.join(' · ')}</span>
                     </div>
                     <div className="flex justify-between py-1 border-b border-[#1A1A1A]/5">
-                      <span className="text-[#8C827A]">Thickness:</span>
+                      <span className="text-[#766A60]">Thickness:</span>
                       <span className="text-[#1A1A1A] font-medium">{activeMaterial.thickness}</span>
                     </div>
                     <div className="flex justify-between py-1 border-b border-[#1A1A1A]/5">
-                      <span className="text-[#8C827A]">Finish:</span>
+                      <span className="text-[#766A60]">Finish:</span>
                       <span className="text-[#1A1A1A] font-medium">{activeMaterial.finish}</span>
                     </div>
                     <div className="flex justify-between py-1 border-b border-[#1A1A1A]/5">
-                      <span className="text-[#8C827A]">Random Faces:</span>
+                      <span className="text-[#766A60]">Random Faces:</span>
                       <span className="text-[#1A1A1A] font-medium">{activeMaterial.randomFaces} continuous</span>
                     </div>
                     {activeMaterial.sqFtPerBox && (
                       <div className="flex justify-between py-1 border-b border-[#1A1A1A]/5">
-                        <span className="text-[#8C827A]">Packaging / Box:</span>
+                        <span className="text-[#766A60]">Packaging / Box:</span>
                         <span className="text-[#1A1A1A] font-medium">
                           {activeMaterial.sqFtPerBox} sq.ft {activeMaterial.weightKgPerBox ? `(${activeMaterial.weightKgPerBox} kg)` : ''}
                         </span>
                       </div>
                     )}
                     <div className="flex justify-between py-1 border-b border-[#1A1A1A]/5">
-                      <span className="text-[#8C827A]">Porosity:</span>
+                      <span className="text-[#766A60]">Porosity:</span>
                       <span className="text-emerald-700 font-medium">&lt; 0.04% (Impervious)</span>
                     </div>
                     <div className="flex justify-between py-1">
-                      <span className="text-[#8C827A]">Pricing:</span>
+                      <span className="text-[#766A60]">Pricing:</span>
                       <span className="text-[#1A1A1A] font-medium">Trade Inquiries Only</span>
                     </div>
                   </div>
@@ -423,7 +423,7 @@ export function PorcelainCatalog({
                           setActiveMaterial(null);
                           onOpenBookCall({ material: activeMaterial.name, service: 'Sample Swatch Request' });
                         }}
-                        className="flex-1 py-3 bg-[#1A1A1A] hover:bg-amber-800 text-white text-xs uppercase tracking-[0.2em] font-medium transition cursor-pointer"
+                        className="flex-1 py-3 bg-[#1A1A1A] hover:bg-bronze text-white text-xs uppercase tracking-[0.2em] font-medium transition cursor-pointer"
                       >
                         Request Sample
                       </button>

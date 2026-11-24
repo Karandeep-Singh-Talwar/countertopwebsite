@@ -49,7 +49,7 @@ export function BookCallModal({
         particleCount: 90,
         spread: 60,
         origin: { y: 0.6 },
-        colors: ['#000000', '#b38e4a', '#10b981'],
+        colors: ['#1A1A1A', '#8A6A3F', '#D9C4A0'],
       });
     } catch {}
   };
@@ -135,14 +135,14 @@ export function BookCallModal({
           initial={{ opacity: 0, scale: 0.95, y: 15 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.95, y: 15 }}
-          className="relative w-full max-w-2xl bg-white border border-gray-200 shadow-2xl overflow-hidden z-10 my-8"
+          className="relative w-full max-w-2xl bg-[#FAF8F5] border border-[#1A1A1A]/10 shadow-2xl overflow-hidden z-10 my-8"
         >
           {/* Top Black Bar */}
-          <div className="h-1.5 w-full bg-black" />
+          <div className="h-px w-full bg-[#1A1A1A]/15" />
 
           <button
             onClick={onClose}
-            className="absolute top-4 right-4 p-2 text-gray-500 hover:text-black transition"
+            className="absolute top-4 right-4 p-2 text-[#6C6863] hover:text-[#1A1A1A] transition cursor-pointer"
             aria-label="Close"
           >
             <X className="w-5 h-5" />
@@ -152,19 +152,19 @@ export function BookCallModal({
             <div className="p-6 sm:p-10">
               {/* Header */}
               <div className="mb-6">
-                <div className="text-[11px] font-bold tracking-[0.2em] uppercase text-gray-500 mb-1">
+                <div className="text-[11px] font-medium tracking-[0.25em] uppercase text-bronze mb-1">
                   FREE 1-ON-1 PORCELAIN SURFACE CONSULTATION
                 </div>
-                <h3 className="text-2xl sm:text-3xl font-serif font-bold text-black tracking-tight">
+                <h3 className="text-2xl sm:text-3xl font-serif font-normal text-[#1A1A1A] tracking-tight">
                   Schedule Your Porcelain Surface Consultation
                 </h3>
-                <p className="text-xs text-gray-600 mt-1">
+                <p className="text-xs text-[#6C6863] mt-1">
                   Connect with a certified porcelain surface specialist. Review layout dimensions, match backsplash tiles to live slab veining, and lock in factory-direct pricing.
                 </p>
               </div>
 
               {/* Progress Steps */}
-              <div className="flex items-center justify-between mb-6 pb-3 border-b border-gray-200 text-xs font-semibold">
+              <div className="flex items-center justify-between mb-6 pb-3 border-b border-[#1A1A1A]/10 text-xs font-medium">
                 {[
                   { num: 1, title: 'Project Scope' },
                   { num: 2, title: 'Date & Time' },
@@ -172,13 +172,13 @@ export function BookCallModal({
                 ].map((s) => (
                   <div key={s.num} className="flex items-center gap-2">
                     <span
-                      className={`w-6 h-6 flex items-center justify-center text-xs font-bold ${
-                        step >= s.num ? 'bg-black text-white' : 'bg-gray-100 text-gray-400'
+                      className={`w-6 h-6 flex items-center justify-center text-xs font-medium rounded-full ${
+                        step >= s.num ? 'bg-[#1A1A1A] text-white' : 'bg-[#EFEAE2] text-[#766A60]'
                       }`}
                     >
                       {s.num}
                     </span>
-                    <span className={step >= s.num ? 'text-black font-bold' : 'text-gray-400'}>
+                    <span className={step >= s.num ? 'text-[#1A1A1A] font-medium' : 'text-[#766A60]'}>
                       {s.title}
                     </span>
                   </div>
@@ -189,7 +189,7 @@ export function BookCallModal({
               {step === 1 && (
                 <div className="space-y-4">
                   <div>
-                    <label className="block text-xs font-bold uppercase tracking-wider text-black mb-2">
+                    <label className="block text-xs font-medium uppercase tracking-[0.18em] text-[#1A1A1A] mb-2">
                       Select your porcelain countertop or tile project:
                     </label>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
@@ -207,8 +207,8 @@ export function BookCallModal({
                           onClick={() => setProjectType(item)}
                           className={`p-3 text-left text-xs border transition ${
                             projectType === item
-                              ? 'border-black bg-gray-50 font-semibold text-black ring-1 ring-black'
-                              : 'border-gray-200 bg-white text-gray-700 hover:border-gray-400'
+                              ? 'border-[#1A1A1A] bg-white font-medium text-[#1A1A1A] ring-1 ring-[#1A1A1A]'
+                              : 'border-[#1A1A1A]/10 bg-white text-[#4A4642] hover:border-[#1A1A1A]/40'
                           }`}
                         >
                           {item}
@@ -219,13 +219,13 @@ export function BookCallModal({
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
                     <div>
-                      <label className="block text-xs font-bold uppercase tracking-wider text-black mb-1.5">
+                      <label className="block text-xs font-medium uppercase tracking-[0.18em] text-[#1A1A1A] mb-1.5">
                         Material Preference
                       </label>
                       <select
                         value={materialPreference}
                         onChange={(e) => setMaterialPreference(e.target.value)}
-                        className="w-full bg-white border border-gray-300 p-2.5 text-xs text-black focus:outline-none focus:border-black"
+                        className="w-full bg-white border border-[#1A1A1A]/15 p-2.5 text-xs text-[#1A1A1A] focus:outline-none focus:border-[#1A1A1A]"
                       >
                         <option value="Calcatta Extra (High-Gloss Vitrified Porcelain)">Calcatta Extra (White & Gold Vein)</option>
                         <option value="Brazilian Amazonite (Crystal Porcelain Slabs)">Brazilian Amazonite (Turquoise Glaze)</option>
@@ -239,7 +239,7 @@ export function BookCallModal({
                     </div>
 
                     <div>
-                      <label className="block text-xs font-bold uppercase tracking-wider text-black mb-1.5">
+                      <label className="block text-xs font-medium uppercase tracking-[0.18em] text-[#1A1A1A] mb-1.5">
                         Approx. Square Footage ({estimatedSqFt} sq ft)
                       </label>
                       <div className="flex items-center gap-3">
@@ -250,9 +250,9 @@ export function BookCallModal({
                           step={5}
                           value={estimatedSqFt}
                           onChange={(e) => setEstimatedSqFt(Number(e.target.value))}
-                          className="w-full h-2 bg-gray-300 cursor-pointer accent-black"
+                          className="w-full h-2 bg-[#1A1A1A]/15 cursor-pointer accent-[#1A1A1A]"
                         />
-                        <span className="text-xs font-bold text-black bg-gray-100 px-2 py-1 border border-gray-300 shrink-0">
+                        <span className="text-xs font-medium tabular-nums text-[#1A1A1A] bg-white px-2 py-1 border border-[#1A1A1A]/15 shrink-0">
                           {estimatedSqFt} sf
                         </span>
                       </div>
@@ -263,7 +263,7 @@ export function BookCallModal({
                     <button
                       type="button"
                       onClick={() => setStep(2)}
-                      className="px-6 py-3 bg-black hover:bg-gray-800 text-white font-bold text-xs uppercase tracking-widest flex items-center gap-2 transition"
+                      className="px-6 py-3 bg-[#1A1A1A] hover:bg-black text-white font-medium text-xs uppercase tracking-[0.2em] cursor-pointer flex items-center gap-2 transition"
                     >
                       <span>Next: Date &amp; Time</span>
                     </button>
@@ -275,7 +275,7 @@ export function BookCallModal({
               {step === 2 && (
                 <div className="space-y-4">
                   <div>
-                    <label className="block text-xs font-bold uppercase tracking-wider text-black mb-2">
+                    <label className="block text-xs font-medium uppercase tracking-[0.18em] text-[#1A1A1A] mb-2">
                       Preferred Day
                     </label>
                     <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
@@ -286,12 +286,12 @@ export function BookCallModal({
                           onClick={() => setSelectedDate(opt.value)}
                           className={`p-2.5 text-center border text-xs transition ${
                             selectedDate === opt.value
-                              ? 'border-black bg-black text-white font-bold'
-                              : 'border-gray-200 bg-white text-gray-700 hover:border-gray-400'
+                              ? 'border-[#1A1A1A] bg-[#1A1A1A] text-white font-medium'
+                              : 'border-[#1A1A1A]/10 bg-white text-[#4A4642] hover:border-[#1A1A1A]/40'
                           }`}
                         >
                           <div>{opt.label}</div>
-                          <div className={`text-[10px] ${selectedDate === opt.value ? 'text-gray-300' : 'text-gray-400'}`}>
+                          <div className={`text-[11px] ${selectedDate === opt.value ? 'text-white/70' : 'text-[#766A60]'}`}>
                             {opt.sub}
                           </div>
                         </button>
@@ -300,7 +300,7 @@ export function BookCallModal({
                   </div>
 
                   <div>
-                    <label className="block text-xs font-bold uppercase tracking-wider text-black mb-2">
+                    <label className="block text-xs font-medium uppercase tracking-[0.18em] text-[#1A1A1A] mb-2">
                       Preferred Time Slot (Your Local Time)
                     </label>
                     <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
@@ -311,8 +311,8 @@ export function BookCallModal({
                           onClick={() => setSelectedTime(t)}
                           className={`p-2 text-center border text-xs transition ${
                             selectedTime === t
-                              ? 'border-black bg-black text-white font-bold'
-                              : 'border-gray-200 bg-white text-gray-700 hover:border-gray-400'
+                              ? 'border-[#1A1A1A] bg-[#1A1A1A] text-white font-medium'
+                              : 'border-[#1A1A1A]/10 bg-white text-[#4A4642] hover:border-[#1A1A1A]/40'
                           }`}
                         >
                           {t}
@@ -325,7 +325,7 @@ export function BookCallModal({
                     <button
                       type="button"
                       onClick={() => setStep(1)}
-                      className="px-4 py-2 border border-gray-300 text-gray-700 hover:text-black text-xs font-medium flex items-center gap-1.5 transition"
+                      className="px-4 py-2 border border-[#1A1A1A]/15 text-[#4A4642] hover:text-[#1A1A1A] hover:border-[#1A1A1A]/40 text-xs font-medium flex items-center gap-1.5 transition"
                     >
                       <ArrowLeft className="w-4 h-4" />
                       <span>Back</span>
@@ -333,7 +333,7 @@ export function BookCallModal({
                     <button
                       type="button"
                       onClick={() => setStep(3)}
-                      className="px-6 py-3 bg-black hover:bg-gray-800 text-white font-bold text-xs uppercase tracking-widest flex items-center gap-2 transition"
+                      className="px-6 py-3 bg-[#1A1A1A] hover:bg-black text-white font-medium text-xs uppercase tracking-[0.2em] cursor-pointer flex items-center gap-2 transition"
                     >
                       <span>Next: Contact Details</span>
                     </button>
@@ -346,7 +346,7 @@ export function BookCallModal({
                 <form onSubmit={handleSubmit} className="space-y-3.5">
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <div>
-                      <label className="block text-xs font-bold uppercase tracking-wider text-black mb-1">
+                      <label className="block text-xs font-medium uppercase tracking-[0.18em] text-[#1A1A1A] mb-1">
                         Full Name *
                       </label>
                       <input
@@ -355,12 +355,12 @@ export function BookCallModal({
                         placeholder="John Doe"
                         value={name}
                         onChange={(e) => setName(e.target.value)}
-                        className="w-full bg-white border border-gray-300 px-3 py-2 text-xs text-black placeholder-gray-400 focus:outline-none focus:border-black"
+                        className="w-full bg-white border border-[#1A1A1A]/15 px-3 py-2 text-xs text-[#1A1A1A] placeholder-[#766A60] focus:outline-none focus:border-[#1A1A1A]"
                       />
                     </div>
 
                     <div>
-                      <label className="block text-xs font-bold uppercase tracking-wider text-black mb-1">
+                      <label className="block text-xs font-medium uppercase tracking-[0.18em] text-[#1A1A1A] mb-1">
                         Phone Number *
                       </label>
                       <input
@@ -369,12 +369,12 @@ export function BookCallModal({
                         placeholder="(555) 000-0000"
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
-                        className="w-full bg-white border border-gray-300 px-3 py-2 text-xs text-black placeholder-gray-400 focus:outline-none focus:border-black"
+                        className="w-full bg-white border border-[#1A1A1A]/15 px-3 py-2 text-xs text-[#1A1A1A] placeholder-[#766A60] focus:outline-none focus:border-[#1A1A1A]"
                       />
                     </div>
 
                     <div>
-                      <label className="block text-xs font-bold uppercase tracking-wider text-black mb-1">
+                      <label className="block text-xs font-medium uppercase tracking-[0.18em] text-[#1A1A1A] mb-1">
                         Email Address (for calendar invite) *
                       </label>
                       <input
@@ -383,12 +383,12 @@ export function BookCallModal({
                         placeholder="john@example.com"
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
-                        className="w-full bg-white border border-gray-300 px-3 py-2 text-xs text-black placeholder-gray-400 focus:outline-none focus:border-black"
+                        className="w-full bg-white border border-[#1A1A1A]/15 px-3 py-2 text-xs text-[#1A1A1A] placeholder-[#766A60] focus:outline-none focus:border-[#1A1A1A]"
                       />
                     </div>
 
                     <div>
-                      <label className="block text-xs font-bold uppercase tracking-wider text-black mb-1">
+                      <label className="block text-xs font-medium uppercase tracking-[0.18em] text-[#1A1A1A] mb-1">
                         Project Zip Code *
                       </label>
                       <input
@@ -397,13 +397,13 @@ export function BookCallModal({
                         placeholder="78701"
                         value={zipCode}
                         onChange={(e) => setZipCode(e.target.value)}
-                        className="w-full bg-white border border-gray-300 px-3 py-2 text-xs text-black placeholder-gray-400 focus:outline-none focus:border-black"
+                        className="w-full bg-white border border-[#1A1A1A]/15 px-3 py-2 text-xs text-[#1A1A1A] placeholder-[#766A60] focus:outline-none focus:border-[#1A1A1A]"
                       />
                     </div>
                   </div>
 
                   <div>
-                    <label className="block text-xs font-bold uppercase tracking-wider text-black mb-1">
+                    <label className="block text-xs font-medium uppercase tracking-[0.18em] text-[#1A1A1A] mb-1">
                       Kitchen Floorplan Notes or Specific Slabs
                     </label>
                     <textarea
@@ -411,23 +411,23 @@ export function BookCallModal({
                       placeholder="e.g. Need mitered waterfall edge on our 10ft island, looking at Calacatta Quartz."
                       value={notes}
                       onChange={(e) => setNotes(e.target.value)}
-                      className="w-full bg-white border border-gray-300 p-2.5 text-xs text-black placeholder-gray-400 focus:outline-none focus:border-black"
+                      className="w-full bg-white border border-[#1A1A1A]/15 p-2.5 text-xs text-[#1A1A1A] placeholder-[#766A60] focus:outline-none focus:border-[#1A1A1A]"
                     />
                   </div>
 
-                  <div className="p-3 bg-gray-50 border border-gray-200 text-xs flex items-center justify-between">
+                  <div className="p-3 bg-[#F3EFE8] border border-[#1A1A1A]/10 text-xs flex items-center justify-between">
                     <div>
-                      <span className="text-gray-500">Selected Appointment:</span>{' '}
-                      <span className="font-bold text-black">{consultationType} on {selectedDate} @ {selectedTime}</span>
+                      <span className="text-[#6C6863]">Selected Appointment:</span>{' '}
+                      <span className="font-medium text-[#1A1A1A]">{consultationType} on {selectedDate} @ {selectedTime}</span>
                     </div>
-                    <span className="text-emerald-700 font-bold uppercase text-[10px]">100% Free</span>
+                    <span className="text-bronze font-medium uppercase tracking-[0.2em] text-[11px]">100% Free</span>
                   </div>
 
                   <div className="pt-2 flex justify-between items-center">
                     <button
                       type="button"
                       onClick={() => setStep(2)}
-                      className="px-4 py-2 border border-gray-300 text-gray-700 hover:text-black text-xs font-medium flex items-center gap-1.5 transition cursor-pointer"
+                      className="px-4 py-2 border border-[#1A1A1A]/15 text-[#4A4642] hover:text-[#1A1A1A] hover:border-[#1A1A1A]/40 text-xs font-medium flex items-center gap-1.5 transition cursor-pointer"
                     >
                       <ArrowLeft className="w-4 h-4" />
                       <span>Back</span>
@@ -438,7 +438,7 @@ export function BookCallModal({
                       transition={{ type: 'spring', stiffness: 400, damping: 25 }}
                       type="submit"
                       disabled={isSubmitting}
-                      className="shimmer-liquid-sheen relative overflow-hidden px-7 py-3 bg-black hover:bg-neutral-800 text-white font-bold text-xs uppercase tracking-widest flex items-center gap-2 transition shadow-lg hover:shadow-2xl disabled:opacity-50 cursor-pointer"
+                      className="shimmer-liquid-sheen relative overflow-hidden px-7 py-3 bg-[#1A1A1A] hover:bg-black text-white font-medium text-xs uppercase tracking-[0.2em] cursor-pointer flex items-center gap-2 transition shadow-lg hover:shadow-2xl disabled:opacity-50 cursor-pointer"
                     >
                       {isSubmitting ? (
                         <span>Reserving Slot...</span>
@@ -456,34 +456,34 @@ export function BookCallModal({
           ) : (
             /* Confirmation Screen */
             <div className="p-8 sm:p-12 text-center">
-              <div className="w-14 h-14 bg-emerald-100 text-emerald-800 rounded-full mx-auto flex items-center justify-center mb-4">
+              <div className="w-14 h-14 bg-bronze/10 text-bronze border border-bronze/30 rounded-full mx-auto flex items-center justify-center mb-4">
                 <CheckCircle2 className="w-8 h-8" />
               </div>
 
-              <div className="text-xs font-mono font-bold text-black mb-1">
+              <div className="text-[11px] font-medium uppercase tracking-[0.25em] text-bronze mb-2">
                 BOOKING REFERENCE: #{confirmedBookingId}
               </div>
 
-              <h3 className="text-2xl font-serif font-bold text-black mb-2">
+              <h3 className="text-2xl font-serif font-normal text-[#1A1A1A] mb-2">
                 Your Consultation is Confirmed!
               </h3>
 
-              <p className="text-xs text-gray-600 max-w-md mx-auto mb-6">
+              <p className="text-xs text-[#6C6863] max-w-md mx-auto mb-6">
                 Thank you, <strong>{name}</strong>. A porcelain surface specialist has reserved your slot for{' '}
                 <strong>{selectedDate} ({selectedTime})</strong>. A calendar invite has been sent to <u>{email}</u>.
               </p>
 
               <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
                 <a
-                  href="tel:18005847522"
-                  className="w-full sm:w-auto px-5 py-2.5 bg-gray-100 hover:bg-gray-200 text-black text-xs font-semibold border border-gray-300 flex items-center justify-center gap-2"
+                  href="tel:18005557522"
+                  className="w-full sm:w-auto px-5 py-2.5 bg-white hover:bg-[#F3EFE8] text-[#1A1A1A] text-xs font-medium border border-[#1A1A1A]/15 flex items-center justify-center gap-2"
                 >
                   <Phone className="w-3.5 h-3.5" />
-                  <span>Call Us Now: (800) 584-SLAB</span>
+                  <span>Call Us Now: (800) 555-SLAB</span>
                 </a>
                 <button
                   onClick={resetForm}
-                  className="w-full sm:w-auto px-6 py-2.5 bg-black text-white text-xs font-bold uppercase tracking-wider"
+                  className="w-full sm:w-auto px-6 py-2.5 bg-[#1A1A1A] hover:bg-black text-white cursor-pointer text-xs font-medium uppercase tracking-[0.2em]"
                 >
                   Return to Site
                 </button>

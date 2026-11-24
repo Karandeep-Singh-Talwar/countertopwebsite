@@ -130,7 +130,7 @@ export function InCommonNav({
               onClick={() => onOpenBookCall({ service: 'Architectural Consultation' })}
               className={`hidden md:inline-flex items-center py-1 text-[11px] tracking-[0.2em] font-medium transition-colors duration-300 cursor-pointer group ${
                 showDarkText
-                  ? 'text-[#1A1A1A] hover:text-amber-800'
+                  ? 'text-[#1A1A1A] hover:text-bronze'
                   : 'text-white/90 hover:text-white'
               }`}
             >
@@ -172,14 +172,14 @@ export function InCommonNav({
               aria-expanded={activeDropdown === 'products'}
               className={`inline-flex items-center gap-1.5 py-1.5 cursor-pointer transition-all duration-200 ${
                 activeDropdown === 'products'
-                  ? 'text-amber-800 font-semibold'
+                  ? 'text-bronze font-semibold'
                   : 'hover:opacity-70'
               }`}
             >
               <span>Products</span>
               <ChevronDown
                 className={`w-3.5 h-3.5 transition-transform duration-300 ease-[0.16,1,0.3,1] ${
-                  activeDropdown === 'products' ? 'rotate-180 text-amber-800' : 'opacity-60'
+                  activeDropdown === 'products' ? 'rotate-180 text-bronze' : 'opacity-60'
                 }`}
               />
             </button>
@@ -202,7 +202,7 @@ export function InCommonNav({
                         onClick={() => setActiveDropdown(null)}
                         className="group block py-2.5 px-3 hover:bg-[#1A1A1A]/[0.03] transition-colors"
                       >
-                        <span className="text-xs uppercase tracking-[0.18em] font-serif font-medium text-[#1A1A1A] group-hover:text-amber-800 transition-colors">
+                        <span className="text-xs uppercase tracking-[0.18em] font-serif font-medium text-[#1A1A1A] group-hover:text-bronze transition-colors">
                           Countertops &amp; Islands
                         </span>
                       </Link>
@@ -213,7 +213,7 @@ export function InCommonNav({
                         onClick={() => setActiveDropdown(null)}
                         className="group block py-2.5 px-3 hover:bg-[#1A1A1A]/[0.03] transition-colors"
                       >
-                        <span className="text-xs uppercase tracking-[0.18em] font-serif font-medium text-[#1A1A1A] group-hover:text-amber-800 transition-colors">
+                        <span className="text-xs uppercase tracking-[0.18em] font-serif font-medium text-[#1A1A1A] group-hover:text-bronze transition-colors">
                           Backsplash &amp; Wall Tile
                         </span>
                       </Link>
@@ -224,7 +224,7 @@ export function InCommonNav({
                         onClick={() => setActiveDropdown(null)}
                         className="group block py-2.5 px-3 hover:bg-[#1A1A1A]/[0.03] transition-colors"
                       >
-                        <span className="text-xs uppercase tracking-[0.18em] font-serif font-medium text-[#1A1A1A] group-hover:text-amber-800 transition-colors">
+                        <span className="text-xs uppercase tracking-[0.18em] font-serif font-medium text-[#1A1A1A] group-hover:text-bronze transition-colors">
                           Architectural Flooring
                         </span>
                       </Link>
@@ -246,14 +246,14 @@ export function InCommonNav({
               aria-expanded={activeDropdown === 'design-tools'}
               className={`inline-flex items-center gap-1.5 py-1.5 cursor-pointer transition-all duration-200 ${
                 activeDropdown === 'design-tools'
-                  ? 'text-amber-800 font-semibold'
+                  ? 'text-bronze font-semibold'
                   : 'hover:opacity-70'
               }`}
             >
               <span>Design Tools</span>
               <ChevronDown
                 className={`w-3.5 h-3.5 transition-transform duration-300 ease-[0.16,1,0.3,1] ${
-                  activeDropdown === 'design-tools' ? 'rotate-180 text-amber-800' : 'opacity-60'
+                  activeDropdown === 'design-tools' ? 'rotate-180 text-bronze' : 'opacity-60'
                 }`}
               />
             </button>
@@ -282,7 +282,7 @@ export function InCommonNav({
                         }}
                         className="w-full text-left group block py-2.5 px-3 hover:bg-[#1A1A1A]/[0.03] transition-colors cursor-pointer"
                       >
-                        <span className="text-xs uppercase tracking-[0.18em] font-serif font-medium text-[#1A1A1A] group-hover:text-amber-800 transition-colors">
+                        <span className="text-xs uppercase tracking-[0.18em] font-serif font-medium text-[#1A1A1A] group-hover:text-bronze transition-colors">
                           Takeoff Estimator
                         </span>
                       </button>
@@ -294,10 +294,10 @@ export function InCommonNav({
                         className="w-full text-left group block py-2.5 px-3 hover:bg-[#1A1A1A]/[0.03] transition-colors cursor-pointer"
                       >
                         <div className="flex items-center justify-between">
-                          <span className="text-xs uppercase tracking-[0.18em] font-serif font-medium text-[#1A1A1A] group-hover:text-amber-800 transition-colors">
+                          <span className="text-xs uppercase tracking-[0.18em] font-serif font-medium text-[#1A1A1A] group-hover:text-bronze transition-colors">
                             Room Visualizer 3D
                           </span>
-                          <span className="text-[9px] font-mono uppercase tracking-wider text-amber-800 font-medium">Preview</span>
+                          <span className="text-[10px] font-sans uppercase tracking-wider text-bronze font-medium">Preview</span>
                         </div>
                       </Link>
                     </div>
@@ -319,7 +319,7 @@ export function InCommonNav({
           <Link
             href="/contact"
             className={`inline-flex items-center gap-1.5 py-1.5 cursor-pointer transition-opacity duration-200 hover:opacity-70 ${
-              pathname === '/contact' ? 'text-amber-800 font-semibold' : ''
+              pathname === '/contact' ? 'text-bronze font-semibold' : ''
             }`}
           >
             <span>Contact Us</span>
@@ -401,7 +401,7 @@ export function InCommonNav({
                   className="py-1.5 text-left text-[#4A4642] hover:text-[#1A1A1A] flex items-center justify-between cursor-pointer"
                 >
                   <span>Room Visualizer 3D</span>
-                  <span className="text-[9px] font-mono text-amber-700">Preview</span>
+                  <span className="text-[10px] font-sans text-bronze">Preview</span>
                 </Link>
               </div>
             )}
@@ -417,7 +417,7 @@ export function InCommonNav({
               className="w-full flex items-center justify-between text-left py-1 text-xs tracking-[0.22em] font-medium text-[#1A1A1A] cursor-pointer"
             >
               <span>Resources</span>
-              <span className="text-[10px] text-amber-800 font-sans tracking-widest uppercase">In Calibration</span>
+              <span className="text-[11px] text-bronze font-sans tracking-widest uppercase">In Calibration</span>
             </button>
           </div>
 
@@ -481,7 +481,7 @@ export function InCommonNav({
                   </button>
 
                   {/* Classical Architectural Keystone Ornament */}
-                  <div className="w-10 h-0.5 bg-amber-800/40 mb-4" />
+                  <div className="w-10 h-0.5 bg-bronze/40 mb-4" />
 
                   {/* Classical Serif Title */}
                   <h3 className="font-serif text-2xl sm:text-3xl text-[#1A1A1A] font-normal tracking-tight">
@@ -489,7 +489,7 @@ export function InCommonNav({
                   </h3>
 
                   {/* Tracked Architectural Department Subtitle */}
-                  <div className="text-[10px] font-sans uppercase tracking-[0.25em] text-amber-800 mt-1 mb-5 font-medium">
+                  <div className="text-[11px] font-sans uppercase tracking-[0.25em] text-bronze mt-1 mb-5 font-medium">
                     {wipModal.subtitle}
                   </div>
 

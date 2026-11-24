@@ -53,3 +53,6 @@ __pycache__/
 
 
 .vercel
+
+# Design-check screenshots and browser profiles
+.taste-skill/

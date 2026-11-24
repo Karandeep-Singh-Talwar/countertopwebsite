@@ -38,11 +38,11 @@ export default function PorcelainCountertopsPage() {
         {/* Dedicated Hero Section: Open, borderless, airy */}
         <section className="max-w-[1680px] mx-auto px-6 md:px-12 py-16 md:py-24 border-b border-[#1A1A1A]/10">
           <div className="max-w-4xl">
-            <div className="text-xs uppercase tracking-[0.25em] text-[#8C827A] mb-3 font-sans font-medium">
+            <div className="text-xs uppercase tracking-[0.25em] text-[#766A60] mb-3 font-sans font-medium">
               Architectural Surface Collection
             </div>
             <h1 className="text-4xl sm:text-6xl md:text-7xl font-serif font-normal tracking-tight text-[#1A1A1A] leading-[1.05]">
-              Porcelain Countertops <span className="italic font-light text-amber-800">Catalogue</span>
+              Porcelain Countertops <span className="italic font-light text-bronze">Catalogue</span>
             </h1>
             <p className="mt-6 text-[#6C6863] text-base sm:text-lg font-normal leading-relaxed">
               Monolithic 9mm vitrified porcelain slabs engineered for kitchen countertops, island waterfalls, and full-height continuous splashbacks. Sized and calibrated so your existing general contractor or tile setter can cut and install using standard diamond wet saws with zero stone fabricator delays.
@@ -75,7 +75,7 @@ export default function PorcelainCountertopsPage() {
             <div className="flex flex-wrap items-center gap-8 mt-10">
               <button
                 onClick={() => handleOpenBookCall({ service: 'Sample Swatch Request', material: 'Porcelain Countertops Collection' })}
-                className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] font-medium text-[#1A1A1A] py-1 border-b border-[#1A1A1A] hover:text-amber-800 hover:border-amber-800 transition-colors cursor-pointer"
+                className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] font-medium text-[#1A1A1A] py-1 border-b border-[#1A1A1A] hover:text-bronze hover:border-bronze transition-colors cursor-pointer"
               >
                 <span>Request Swatches</span>
               </button>

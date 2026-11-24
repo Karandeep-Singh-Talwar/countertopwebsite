@@ -124,7 +124,7 @@ export function MaterialsCatalogView({
       </section>
 
       {/* 2. Four Material Switcher Pillars */}
-      <section className="border-b border-[#1A1A1A]/10 bg-white sticky top-[68px] z-30 shadow-sm">
+      <section className="border-b border-[#1A1A1A]/10 bg-white sticky top-[76px] md:top-[127px] z-30 shadow-sm">
         <div className="max-w-[1680px] mx-auto px-6 md:px-12">
           <div className="flex items-center justify-center overflow-x-auto py-1 scrollbar-none gap-2 sm:gap-6">
             <div className="flex items-center justify-center gap-2 sm:gap-6 py-2">
@@ -161,7 +161,7 @@ export function MaterialsCatalogView({
       <section className="py-5 border-b border-[#1A1A1A]/10 bg-[#FAF8F5]">
         <div className="max-w-[1680px] mx-auto px-6 md:px-12 flex flex-wrap items-center justify-between gap-4">
           <div className="flex flex-wrap items-center gap-6 text-xs uppercase tracking-[0.2em] font-sans">
-            <span className="text-[#8C827A] font-medium">Palette:</span>
+            <span className="text-[#766A60] font-medium">Palette:</span>
             {PALETTES.map((pal) => {
               const isSelected = selectedPalette === pal.id;
               return (
@@ -214,7 +214,7 @@ export function MaterialsCatalogView({
                 whileInView={{ opacity: 1, y: 0, scale: 1 }}
                 viewport={{ once: true, margin: '-40px' }}
                 transition={{ duration: 0.7, delay: (idx % 6) * 0.08, ease: [0.16, 1, 0.3, 1] }}
-                whileHover={{ y: -6 }}
+                whileHover={{ y: -2 }}
                 className="group flex flex-col bg-white border border-[#1A1A1A]/10 transition-all duration-300 hover:border-[#1A1A1A] hover:shadow-2xl"
               >
                 {/* Visual Preview */}
@@ -227,7 +227,7 @@ export function MaterialsCatalogView({
                     alt={product.name}
                     fill
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                    className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                    className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                   />
                   <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center opacity-0 group-hover:opacity-100">
                     <span className="px-4 py-2 bg-white text-[#1A1A1A] text-xs uppercase tracking-widest font-sans shadow-md flex items-center gap-2 font-medium">
@@ -240,13 +240,13 @@ export function MaterialsCatalogView({
                 {/* Information Body */}
                 <div className="p-6 sm:p-8 flex-1 flex flex-col justify-between space-y-6">
                   <div>
-                    <div className="flex items-center justify-between text-[11px] font-sans uppercase tracking-[0.2em] text-[#8C827A]">
+                    <div className="flex items-center justify-between text-[11px] font-sans uppercase tracking-[0.2em] text-[#766A60]">
                       <span>{product.material}</span>
                       <span>{product.thickness}</span>
                     </div>
                     <h3
                       onClick={() => setActiveProduct(product)}
-                      className="mt-2 text-2xl font-serif font-normal text-[#1A1A1A] cursor-pointer hover:text-amber-800 transition-colors"
+                      className="mt-2 text-2xl font-serif font-normal text-[#1A1A1A] cursor-pointer hover:text-bronze transition-colors"
                     >
                       {product.name}
                     </h3>
@@ -257,7 +257,7 @@ export function MaterialsCatalogView({
 
                   <div className="pt-4 border-t border-[#1A1A1A]/10 flex items-center justify-between">
                     <div>
-                      <span className="text-[10px] uppercase tracking-[0.2em] text-[#8C827A] block font-sans">
+                      <span className="text-[11px] uppercase tracking-[0.2em] text-[#766A60] block font-sans">
                         Surface Finish
                       </span>
                       <span className="text-sm font-serif text-[#1A1A1A] font-medium">
@@ -347,7 +347,7 @@ export function MaterialsCatalogView({
                 {/* Details Column (5 cols) */}
                 <div className="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between space-y-6 bg-[#FAF8F5]">
                   <div>
-                    <div className="text-[10px] uppercase font-sans font-medium tracking-[0.25em] text-amber-800">
+                    <div className="text-[11px] uppercase font-sans font-medium tracking-[0.25em] text-bronze">
                       {activeProduct.material} · {categoryTitle}
                     </div>
                     <h3 className="text-3xl font-serif font-normal text-[#1A1A1A] mt-2">
@@ -383,7 +383,7 @@ export function MaterialsCatalogView({
                       </div>
                       <div className="flex justify-between py-1 border-b border-[#1A1A1A]/5">
                         <span className="text-[#6C6863]">Heat Resistance</span>
-                        <span className="font-medium text-amber-800">{activeProduct.specs.thermalRating}</span>
+                        <span className="font-medium text-bronze">{activeProduct.specs.thermalRating}</span>
                       </div>
                     </div>
                   </div>

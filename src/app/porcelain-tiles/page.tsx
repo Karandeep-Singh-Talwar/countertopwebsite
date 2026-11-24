@@ -74,11 +74,11 @@ export default function PorcelainTilesPage() {
         {/* Category Hero: Open & Borderless */}
         <section className="max-w-[1680px] mx-auto px-6 md:px-12 py-16 md:py-24 border-b border-[#1A1A1A]/10">
           <div className="max-w-4xl">
-            <div className="text-xs uppercase tracking-[0.25em] text-[#8C827A] mb-3 font-sans font-medium">
+            <div className="text-xs uppercase tracking-[0.25em] text-[#766A60] mb-3 font-sans font-medium">
               Architectural Continuity Sizing
             </div>
             <h1 className="text-4xl sm:text-6xl md:text-7xl font-serif font-normal tracking-tight text-[#1A1A1A] leading-[1.05]">
-              Porcelain Tiles <span className="italic font-light text-amber-800">Catalogue</span>
+              Porcelain Tiles <span className="italic font-light text-bronze">Catalogue</span>
             </h1>
             <p className="mt-6 text-[#6C6863] text-base sm:text-lg font-normal leading-relaxed">
               Large-format 600×1200mm (24"×48") and 600×600mm (24"×24") vitrified floor and wall tiles. Pressed with the exact same high-gloss and silk glazes as our porcelain countertops, allowing unbroken material continuity across your floors, feature walls, shower enclosures, and exterior terraces.
@@ -105,7 +105,7 @@ export default function PorcelainTilesPage() {
                     step={10}
                     value={tileSqFt}
                     onChange={(e) => setTileSqFt(Math.max(15, Number(e.target.value)))}
-                    className="w-24 bg-transparent border-b border-[#1A1A1A]/30 focus:border-amber-800 text-xl font-serif text-[#1A1A1A] text-right py-0.5 outline-none"
+                    className="w-24 bg-transparent border-b border-[#1A1A1A]/30 focus:border-bronze text-xl font-serif text-[#1A1A1A] text-right py-0.5 outline-none"
                   />
                   <span className="text-xs font-sans text-[#6C6863]">sq.ft</span>
                 </div>
@@ -130,7 +130,7 @@ export default function PorcelainTilesPage() {
                 <div className="flex items-end">
                   <button
                     onClick={() => handleOpenBookCall({ service: 'Sample Swatch Request', material: `Porcelain Tile Crate (${boxesNeeded} Boxes / ${tileSqFt} sq.ft)`, sqFt: tileSqFt })}
-                    className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] font-medium text-[#1A1A1A] py-1 border-b border-[#1A1A1A] hover:text-amber-800 hover:border-amber-800 transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] font-medium text-[#1A1A1A] py-1 border-b border-[#1A1A1A] hover:text-bronze hover:border-bronze transition-colors cursor-pointer"
                   >
                     <span>Request Tile Swatches</span>
                   </button>
@@ -156,7 +156,7 @@ export default function PorcelainTilesPage() {
                   className={`py-1 relative transition-colors cursor-pointer ${
                     selectedFormat === tab.id
                       ? 'text-[#1A1A1A] font-medium'
-                      : 'text-[#8C827A] hover:text-[#1A1A1A]'
+                      : 'text-[#766A60] hover:text-[#1A1A1A]'
                   }`}
                 >
                   <span>{tab.label}</span>
@@ -167,7 +167,7 @@ export default function PorcelainTilesPage() {
               ))}
             </div>
 
-            <div className="text-xs text-[#8C827A] font-mono tracking-wider">
+            <div className="text-xs text-[#766A60] font-sans tabular-nums tracking-wider">
               Showing <span className="font-semibold text-[#1A1A1A]">{tileItems.length}</span> matching vitrified architectural tiles
             </div>
           </div>
@@ -191,18 +191,18 @@ export default function PorcelainTilesPage() {
                       alt={tile.name}
                       fill
                       sizes="(max-width: 1024px) 100vw, 33vw"
-                      className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
+                      className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                     />
                     <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-500" />
                   </div>
 
                   <div className="pt-6">
-                    <div className="flex items-center justify-between text-[11px] uppercase tracking-[0.2em] text-[#8C827A] mb-1.5 font-mono">
+                    <div className="flex items-center justify-between text-[11px] uppercase tracking-[0.2em] text-[#766A60] mb-1.5 font-sans tabular-nums">
                       <span>PEI IV Wear Class</span>
                       <span>{tile.randomFaces} Faces</span>
                     </div>
 
-                    <h3 className="text-2xl sm:text-3xl font-serif font-light tracking-tight text-[#1A1A1A] mb-2 group-hover:text-amber-800 transition-colors">
+                    <h3 className="text-2xl sm:text-3xl font-serif font-light tracking-tight text-[#1A1A1A] mb-2 group-hover:text-bronze transition-colors">
                       {tile.name} Tile
                     </h3>
 
@@ -210,7 +210,7 @@ export default function PorcelainTilesPage() {
                       {tile.description}
                     </p>
 
-                    <p className="text-xs text-amber-800 font-light italic">
+                    <p className="text-xs text-bronze font-light italic">
                       Direct match to {tile.name} countertop slabs.
                     </p>
                   </div>
@@ -257,7 +257,7 @@ export default function PorcelainTilesPage() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
                   <div className="absolute bottom-8 left-8 right-8 text-white">
-                    <span className="text-[10px] uppercase tracking-[0.25em] text-amber-400 block mb-2 font-mono">
+                    <span className="text-[11px] uppercase tracking-[0.25em] text-champagne block mb-2 font-sans tabular-nums">
                       Architectural Tile Series
                     </span>
                     <h4 className="text-3xl sm:text-4xl font-serif font-light tracking-tight">{activeMaterial.name}</h4>
@@ -267,31 +267,31 @@ export default function PorcelainTilesPage() {
 
                 <div className="md:w-1/2 p-8 sm:p-10 space-y-6 text-[#1A1A1A] overflow-y-auto">
                   <div>
-                    <h5 className="text-[11px] uppercase tracking-[0.2em] text-[#8C827A] mb-2 font-mono">Tile Specification</h5>
+                    <h5 className="text-[11px] uppercase tracking-[0.2em] text-[#766A60] mb-2 font-sans tabular-nums">Tile Specification</h5>
                     <p className="text-[14px] leading-relaxed text-[#59534E] font-light">
                       {activeMaterial.description}
                     </p>
                   </div>
 
-                  <div className="space-y-3 pt-4 border-t border-[#1A1A1A]/10 text-xs font-mono">
+                  <div className="space-y-3 pt-4 border-t border-[#1A1A1A]/10 text-xs font-sans tabular-nums">
                     <div className="flex justify-between py-1">
-                      <span className="text-[#8C827A]">Available Formats:</span>
+                      <span className="text-[#766A60]">Available Formats:</span>
                       <span className="text-[#1A1A1A] font-medium">600×1200mm · 600×600mm</span>
                     </div>
                     <div className="flex justify-between py-1">
-                      <span className="text-[#8C827A]">Slip Rating:</span>
+                      <span className="text-[#766A60]">Slip Rating:</span>
                       <span className="text-[#1A1A1A] font-medium">R10 Wet / Dry</span>
                     </div>
                     <div className="flex justify-between py-1">
-                      <span className="text-[#8C827A]">Wear Rating:</span>
+                      <span className="text-[#766A60]">Wear Rating:</span>
                       <span className="text-[#1A1A1A] font-medium">PEI IV Commercial Heavy</span>
                     </div>
                     <div className="flex justify-between py-1">
-                      <span className="text-[#8C827A]">Crate Coverage:</span>
+                      <span className="text-[#766A60]">Crate Coverage:</span>
                       <span className="text-[#1A1A1A] font-medium">15.5 sq.ft (2 pcs / box)</span>
                     </div>
                     <div className="flex justify-between py-1">
-                      <span className="text-[#8C827A]">Pricing:</span>
+                      <span className="text-[#766A60]">Pricing:</span>
                       <span className="text-[#1A1A1A] font-medium">Trade Inquiries Only</span>
                     </div>
                   </div>
@@ -302,7 +302,7 @@ export default function PorcelainTilesPage() {
                         setActiveMaterial(null);
                         handleOpenBookCall({ material: `${activeMaterial.name} Tile`, service: 'Sample Swatch Request' });
                       }}
-                      className="flex-1 py-3 bg-[#1A1A1A] hover:bg-amber-800 text-white text-xs uppercase tracking-[0.2em] font-medium transition cursor-pointer"
+                      className="flex-1 py-3 bg-[#1A1A1A] hover:bg-bronze text-white text-xs uppercase tracking-[0.2em] font-medium transition cursor-pointer"
                     >
                       Request Swatch
                     </button>

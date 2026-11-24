@@ -28,7 +28,7 @@ export function VeronaCrestLogo({
         viewBox="0 0 100 92"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
-        className="transition-transform duration-300 group-hover:scale-105"
+        className="transition-transform duration-300 group-hover:scale-[1.03]"
         style={{ color: crestColor }}
         aria-hidden="true"
       >

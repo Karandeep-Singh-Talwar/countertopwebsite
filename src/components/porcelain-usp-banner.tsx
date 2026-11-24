@@ -135,7 +135,7 @@ export function PorcelainUspBanner({
           className="mb-8 pb-5 border-b border-white/10 flex items-center justify-between"
         >
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif font-normal tracking-tight text-white leading-[1.1]">
-            Why Modern Designers Prefer <span className="italic font-light text-amber-300">Porcelain</span>
+            Why Modern Designers Prefer <span className="italic font-light text-champagne">Porcelain</span>
           </h2>
         </motion.div>
 
@@ -156,7 +156,7 @@ export function PorcelainUspBanner({
                 onClick={() => setActiveIndex(idx)}
                 className={`group relative overflow-hidden cursor-pointer border transition-all duration-500 ease-[cubic-bezier(0.25,1,0.5,1)] ${
                   isActive
-                    ? 'lg:flex-[2.6] min-h-[220px] lg:min-h-0 border-amber-400/50 bg-black/80 shadow-[0_16px_40px_rgba(0,0,0,0.6)]'
+                    ? 'lg:flex-[2.6] min-h-[220px] lg:min-h-0 border-champagne/50 bg-black/80 shadow-[0_16px_40px_rgba(0,0,0,0.6)]'
                     : 'lg:flex-[1] min-h-[80px] lg:min-h-0 border-white/10 hover:border-white/20 bg-black/40'
                 }`}
               >
@@ -187,7 +187,7 @@ export function PorcelainUspBanner({
                 <div className="relative z-10 flex flex-col justify-between h-full p-5 sm:p-6">
                   {/* Top Bar: Numeral */}
                   <div>
-                    <span className="font-sans text-[11px] uppercase tracking-[0.25em] text-amber-300 font-medium">
+                    <span className="font-sans text-[11px] uppercase tracking-[0.25em] text-champagne font-medium">
                       {pillar.num}
                     </span>
                   </div>
@@ -197,8 +197,8 @@ export function PorcelainUspBanner({
                     <h3
                       className={`font-serif font-normal text-white leading-snug transition-all duration-300 ${
                         isActive
-                          ? 'text-2xl sm:text-3xl text-amber-200 mb-2'
-                          : 'text-base sm:text-lg group-hover:text-amber-100'
+                          ? 'text-2xl sm:text-3xl text-champagne mb-2'
+                          : 'text-base sm:text-lg group-hover:text-champagne'
                       }`}
                     >
                       {pillar.title}
@@ -257,7 +257,7 @@ export function PorcelainUspBanner({
               type="button"
               onClick={handlePrevComparison}
               aria-label="Previous specification"
-              className="absolute left-0 sm:left-4 top-1/2 -translate-y-1/2 z-40 w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-white/10 bg-[#0E0E10]/80 hover:bg-[#1A1A1E] backdrop-blur-md flex items-center justify-center text-white/70 hover:text-white hover:border-amber-400/40 transition-all shadow-[0_8px_24px_rgba(0,0,0,0.6)] cursor-pointer"
+              className="absolute left-0 sm:left-4 top-1/2 -translate-y-1/2 z-40 w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-white/10 bg-[#0E0E10]/80 hover:bg-[#1A1A1E] backdrop-blur-md flex items-center justify-center text-white/70 hover:text-white hover:border-champagne/40 transition-all shadow-[0_8px_24px_rgba(0,0,0,0.6)] cursor-pointer"
             >
               <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 19l-7-7 7-7" />
@@ -269,7 +269,7 @@ export function PorcelainUspBanner({
               type="button"
               onClick={handleNextComparison}
               aria-label="Next specification"
-              className="absolute right-0 sm:right-4 top-1/2 -translate-y-1/2 z-40 w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-white/10 bg-[#0E0E10]/80 hover:bg-[#1A1A1E] backdrop-blur-md flex items-center justify-center text-white/70 hover:text-white hover:border-amber-400/40 transition-all shadow-[0_8px_24px_rgba(0,0,0,0.6)] cursor-pointer"
+              className="absolute right-0 sm:right-4 top-1/2 -translate-y-1/2 z-40 w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-white/10 bg-[#0E0E10]/80 hover:bg-[#1A1A1E] backdrop-blur-md flex items-center justify-center text-white/70 hover:text-white hover:border-champagne/40 transition-all shadow-[0_8px_24px_rgba(0,0,0,0.6)] cursor-pointer"
             >
               <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 5l7 7-7 7" />
@@ -351,7 +351,7 @@ export function PorcelainUspBanner({
                     style={openBottomMaskStyle}
                     className={`absolute w-[290px] sm:w-[350px] md:w-[380px] rounded-t-2xl sm:rounded-t-3xl border-t border-x border-b-0 border-white/[0.08] bg-gradient-to-b from-[#141417]/95 via-[#0e0e11]/70 to-transparent p-6 sm:p-7 pb-16 sm:pb-24 shadow-[0_20px_50px_rgba(0,0,0,0.8)] transition-colors duration-300 ${
                       isActive
-                        ? 'cursor-grab active:cursor-grabbing border-amber-400/30'
+                        ? 'cursor-grab active:cursor-grabbing border-champagne/30'
                         : 'cursor-pointer hover:opacity-50'
                     }`}
                   >
@@ -374,7 +374,7 @@ export function PorcelainUspBanner({
 
                       {/* Natural Stone Block */}
                       <div className="mt-5">
-                        <div className="text-[9px] font-mono font-semibold tracking-[0.22em] text-neutral-500 uppercase mb-1.5">
+                        <div className="text-[10px] font-sans font-semibold tracking-[0.22em] text-neutral-500 uppercase mb-1.5">
                           <span>NATURAL STONE</span>
                         </div>
                         <p className="text-[11.5px] sm:text-xs text-neutral-500 leading-relaxed font-light">
@@ -396,7 +396,7 @@ export function PorcelainUspBanner({
                   onClick={() => setRollingIndex(idx)}
                   className={`h-1.5 rounded-full transition-all duration-300 cursor-pointer ${
                     idx === rollingIndex
-                      ? 'w-8 bg-amber-400/90 shadow-[0_0_12px_rgba(251,191,36,0.35)]'
+                      ? 'w-8 bg-champagne/90 shadow-[0_0_12px_rgba(217,196,160,0.35)]'
                       : 'w-2 bg-white/20 hover:bg-white/40'
                   }`}
                   aria-label={`Specification ${item.num}`}

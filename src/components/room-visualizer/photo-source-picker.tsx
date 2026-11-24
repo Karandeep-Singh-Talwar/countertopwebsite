@@ -156,7 +156,7 @@ export function PhotoSourcePicker({ onPhoto, initialPreset }: PhotoSourcePickerP
         <div className={`${optionClass} justify-between`}>
           <div>
             <div className="flex items-center gap-2 mb-3">
-              <Sparkles className="w-6 h-6 text-amber-700" />
+              <Sparkles className="w-6 h-6 text-bronze" />
               <span className="font-serif text-2xl">Try luxury presets</span>
             </div>
             <span className="text-sm text-[#6C6863] block mb-4">
@@ -173,7 +173,7 @@ export function PhotoSourcePicker({ onPhoto, initialPreset }: PhotoSourcePickerP
                 className="w-full px-3 py-2 bg-white/90 hover:bg-black hover:text-white border border-[#1A1A1A]/10 text-left text-xs uppercase tracking-wider transition-all flex items-center justify-between cursor-pointer group/btn"
               >
                 <span className="font-medium truncate">{room.title}</span>
-                <span className="text-[10px] text-amber-700 group-hover/btn:text-amber-300 font-sans ml-2 shrink-0">
+                <span className="text-[11px] text-bronze group-hover/btn:text-champagne font-sans ml-2 shrink-0">
                   {room.type}
                 </span>
               </button>
