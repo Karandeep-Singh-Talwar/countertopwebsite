@@ -45,7 +45,7 @@ export default function PorcelainCountertopsPage() {
               Porcelain Countertops <span className="italic font-light text-bronze">Catalogue</span>
             </h1>
             <p className="mt-6 text-[#6C6863] text-base sm:text-lg font-normal leading-relaxed">
-              Monolithic 9mm vitrified porcelain slabs engineered for kitchen countertops, island waterfalls, and full-height continuous splashbacks. Sized and calibrated so your existing general contractor or tile setter can cut and install using standard diamond wet saws with zero stone fabricator delays.
+              9 mm porcelain slabs for kitchen counters, island waterfalls and full-height backsplashes. Your general contractor or tile setter cuts and installs them with a standard diamond wet saw, so there is no wait for a stone fabricator.
             </p>
 
             {/* Editorial Metric Strip */}
@@ -83,7 +83,7 @@ export default function PorcelainCountertopsPage() {
                 onClick={() => handleOpenBookCall({ service: 'Contractor Porcelain Consultation' })}
                 className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] font-medium text-[#59534E] hover:text-[#1A1A1A] py-1 border-b border-[#1A1A1A]/20 hover:border-[#1A1A1A] transition-colors cursor-pointer"
               >
-                <span>Schedule Material Consultation</span>
+                <span>Book a consultation</span>
               </button>
             </div>
           </div>

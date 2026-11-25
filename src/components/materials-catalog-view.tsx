@@ -111,7 +111,7 @@ export function MaterialsCatalogView({
             className="max-w-4xl"
           >
             <div className="text-xs uppercase tracking-[0.25em] text-white/70 mb-3 font-sans font-medium">
-              Architectural Surface Collection
+              Surfaces by application
             </div>
             <h1 className="text-white text-4xl sm:text-6xl md:text-7xl font-serif font-normal tracking-tight leading-[1.05]">
               {categoryTitle}
@@ -197,12 +197,12 @@ export function MaterialsCatalogView({
       <section className="py-16 md:py-24 max-w-[1680px] mx-auto px-6 md:px-12">
         {filteredProducts.length === 0 ? (
           <div className="text-center py-24 bg-white border border-[#1A1A1A]/10 p-8">
-            <p className="text-lg font-serif text-[#6C6863]">No stones match the selected palette filter.</p>
+            <p className="text-lg font-serif text-[#6C6863]">No designs in this colour for this material yet.</p>
             <button
               onClick={() => setSelectedPalette('all')}
               className="mt-4 px-6 py-2.5 bg-[#1A1A1A] text-white text-xs uppercase tracking-widest cursor-pointer"
             >
-              Reset Palette Filter
+              Show all colours
             </button>
           </div>
         ) : (
@@ -232,7 +232,7 @@ export function MaterialsCatalogView({
                   <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center opacity-0 group-hover:opacity-100">
                     <span className="px-4 py-2 bg-white text-[#1A1A1A] text-xs uppercase tracking-widest font-sans shadow-md flex items-center gap-2 font-medium">
                       <Maximize2 className="w-3.5 h-3.5" />
-                      <span>Inspect Surface</span>
+                      <span>See details</span>
                     </span>
                   </div>
                 </div>
@@ -278,7 +278,7 @@ export function MaterialsCatalogView({
                       }}
                       className="shimmer-liquid-sheen relative overflow-hidden inline-flex items-center gap-1.5 px-4 py-2 bg-[#1A1A1A] hover:bg-black text-white text-[11px] uppercase tracking-[0.2em] font-medium transition-colors cursor-pointer shadow-sm hover:shadow-md"
                     >
-                      <span>Inquire</span>
+                      <span>Ask about it</span>
                     </motion.button>
                   </div>
                 </div>
@@ -322,7 +322,7 @@ export function MaterialsCatalogView({
 
                   {/* Toggle between Full Slab vs Room Application */}
                   <div className="p-4 bg-[#1A1714] border-t border-white/10 flex items-center justify-between text-xs font-sans text-white">
-                    <span className="uppercase tracking-[0.2em] opacity-60">Inspection View</span>
+                    <span className="uppercase tracking-[0.2em] opacity-60">View</span>
                     <div className="flex items-center divide-x divide-white/20 border border-white/20">
                       <button
                         onClick={() => setViewMode('slab')}
@@ -394,7 +394,7 @@ export function MaterialsCatalogView({
                       className="w-full py-3 bg-[#C5A880]/15 border border-[#C5A880]/60 text-[#1A1A1A] hover:bg-[#C5A880]/25 text-xs uppercase tracking-[0.2em] font-medium transition-all cursor-pointer flex items-center justify-center gap-2 text-center"
                     >
                       <Sparkles className="w-3.5 h-3.5 text-[#A67C52]" />
-                      Visualize in Your Room (AI)
+                      See it in your room
                     </Link>
                     <motion.button
                       whileHover={{ y: -2, scale: 1.01 }}
@@ -410,7 +410,7 @@ export function MaterialsCatalogView({
                       }}
                       className="shimmer-liquid-sheen relative overflow-hidden w-full py-3 bg-[#1A1A1A] hover:bg-black text-white text-xs uppercase tracking-[0.2em] font-medium transition-all shadow-md hover:shadow-xl cursor-pointer text-center"
                     >
-                      Request Swatch Sample
+                      Request a swatch
                     </motion.button>
                     <motion.button
                       whileHover={{ y: -2, scale: 1.01 }}
@@ -426,7 +426,7 @@ export function MaterialsCatalogView({
                       }}
                       className="w-full py-3 border border-[#1A1A1A] text-[#1A1A1A] hover:bg-[#F2EFE9] text-xs uppercase tracking-[0.2em] font-medium transition-all cursor-pointer text-center"
                     >
-                      Book Material Consultation
+                      Book a consultation
                     </motion.button>
                   </div>
                 </div>

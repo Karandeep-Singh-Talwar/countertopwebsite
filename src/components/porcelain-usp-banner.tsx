@@ -45,41 +45,41 @@ export function PorcelainUspBanner({
     {
       id: 'contractor' as const,
       num: '01',
-      title: 'Contractor Installable',
+      title: 'Installed by your tile contractor',
       description:
-        'Cut and mitred on-site with standard diamond wet saws with zero specialized stone fabricator wait times.',
+        'Cut and mitred on site with a standard diamond wet saw. No stone fabricator, no weeks of waiting.',
       image: '/catalog/products/room_volcano_green.jpg',
     },
     {
       id: 'continuity' as const,
       num: '02',
-      title: 'Seamless Surface Flow',
+      title: 'One pattern from island to floor',
       description:
-        'Order one continuous batch to seamlessly match identical veining across kitchen island, full backsplash, and floor.',
+        'Order the countertop, backsplash and floor from one batch and the veining matches across all three.',
       image: '/catalog/products/room_calcatta_extra.jpg',
     },
     {
       id: 'cost' as const,
       num: '03',
-      title: 'Direct Jobsite Logistics',
+      title: 'Shipped direct to your site',
       description:
-        'Delivers the depth of rare Italian natural quarried marble with direct jobsite freight and zero showroom markups.',
+        'Crated at the kiln and delivered to your driveway in timber frames. There is no showroom markup on the way.',
       image: '/catalog/products/room_amazonite.jpg',
     },
     {
       id: 'designs' as const,
       num: '04',
-      title: 'Rare Mineral Slabs',
+      title: 'The look of rare stone',
       description:
-        'High-definition Italian glazing replicates rare Calacatta, Amazonite, and onyx with non-repeating continuous faces.',
+        'Calacatta, Amazonite and onyx looks in a high-definition glaze, with several faces per design so a floor does not repeat.',
       image: '/catalog/products/room_fuji_gold.jpg',
     },
     {
       id: 'durability' as const,
       num: '05',
-      title: 'Heat Proof & Durable',
+      title: 'Hot pans go straight on it',
       description:
-        'Boiling Dutch ovens sit directly on surfaces without trivets; zero porosity wipes wine, lemon, and turmeric clean.',
+        'Set boiling pots straight off the burner. Red wine, lemon juice and turmeric wipe away with a damp cloth.',
       image: '/catalog/products/room_bellagio_green.jpg',
     },
   ];
@@ -90,36 +90,36 @@ export function PorcelainUspBanner({
       category: 'CONTINUOUS FLOW',
       title: 'Counter-to-Backsplash',
       verona:
-        'Unbroken slab flows seamlessly into full backsplash and floor planes from a single continuous run.',
+        'One batch runs from the counter up the backsplash and across the floor in the same veining.',
       naturalStone:
-        'Disjointed quarry lots, mismatched veining seams, and exorbitant custom fabrication fees.',
+        'Separate quarry lots that rarely match, visible seams and custom fabrication fees.',
     },
     {
       num: '02',
       category: 'INTEGRATED MILLWORK',
       title: 'Monolithic Sinks',
       verona:
-        'Precision mitred apron basins and knife-edge drawers withstand boiling water and thermal shock.',
+        'Mitred apron sinks and thin drawer fronts that take boiling water and sudden temperature changes.',
       naturalStone:
-        'Too brittle for mitred joins; demands secondary undermount metal pans and concealed brackets.',
+        'Too brittle to mitre, so it needs a separate undermount sink and hidden brackets.',
     },
     {
       num: '03',
       category: 'CONTINUITY',
       title: 'Indoor-to-Outdoor',
       verona:
-        'Zero UV fading or frost crack; flows seamlessly across glass thresholds directly to outdoor terraces.',
+        'It does not fade in sun or crack in frost, so the same floor runs through the door onto the terrace.',
       naturalStone:
-        'Yellows and chalks under solar rays; winter freeze-thaw cycles provoke micro-fissure splitting.',
+        'Yellows in strong sun and splits after winters of freezing and thawing.',
     },
     {
       num: '04',
       category: 'STRUCTURE',
       title: 'Floating Cantilevers',
       verona:
-        'High flexural endurance allows razor-thin 12mm island overhangs without visible steel sub-framing.',
+        'Strong enough for thin island overhangs without visible steel supports underneath.',
       naturalStone:
-        'Heavier 30mm dead-weight prone to sudden shear; requires bulky steel gussets and knee corbels.',
+        'Heavy 30 mm slabs need steel brackets or corbels under any overhang.',
     },
   ];
 
@@ -135,7 +135,7 @@ export function PorcelainUspBanner({
           className="mb-8 pb-5 border-b border-white/10 flex items-center justify-between"
         >
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif font-normal tracking-tight text-white leading-[1.1]">
-            Why Modern Designers Prefer <span className="italic font-light text-champagne">Porcelain</span>
+            Why designers choose <span className="italic font-light text-champagne">porcelain</span>
           </h2>
         </motion.div>
 
@@ -233,13 +233,13 @@ export function PorcelainUspBanner({
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 lg:mb-14 gap-6">
             <div>
               <h3 className="text-3xl sm:text-4xl lg:text-[44px] font-serif font-normal text-white tracking-tight leading-[1.18]">
-                Engineered for Permanence,<br />
-                <span className="italic font-light text-neutral-200">Crafted for Living</span>
+                Porcelain beside<br />
+                <span className="italic font-light text-neutral-200">natural stone</span>
               </h3>
             </div>
             <div className="max-w-md lg:max-w-lg">
               <p className="text-xs sm:text-[13px] text-neutral-400 font-light leading-relaxed">
-                Where classic marble demands constant vigilance, Carrara &amp; Clay vitrified stone offers complete freedom. Hot cast-iron, spilled Chianti, and morning sunlight leave no trace.
+                Marble needs sealing and stains with wine and lemon. Porcelain needs warm water and soap, and you never seal it.
               </p>
             </div>
           </div>

@@ -38,9 +38,9 @@ export default function BacksplashWallTilePage() {
         <MaterialsCatalogView
           category="backsplash-walltile"
           categoryNumber="02"
-          categoryTitle="Backsplash & Wall Tile"
+          categoryTitle="Backsplash and Wall Tile"
           categoryTagline="Full-Height Vertical Cladding & Moisture-Proof Wall Systems"
-          categoryDescription="Seamless vertical transitions from countertop to ceiling. Explore bookmatched porcelain slabs, radiant natural quartzite feature walls, impervious granite splashbacks, and stain-proof quartz surfaces."
+          categoryDescription="Porcelain slabs and tiles that run from the countertop to the ceiling, with quartzite, granite and quartz for feature walls and splashbacks."
           heroImage="/catalog/products/backsplash_walltile_hero.jpg"
           initialMaterial="porcelain"
           onOpenQuoteModal={handleOpenQuoteModal}

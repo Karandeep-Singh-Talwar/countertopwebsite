@@ -119,7 +119,7 @@ export default function ContactPage() {
             </div>
 
             <div className="text-xs uppercase tracking-[0.25em] text-bronze font-sans font-medium mb-2">
-              Customer Support &amp; Consultations
+              Questions, samples and orders
             </div>
 
             <h1 className="text-4xl sm:text-6xl md:text-7xl font-serif font-normal tracking-tight text-[#1A1A1A] leading-[1.05]">
@@ -127,7 +127,7 @@ export default function ContactPage() {
             </h1>
 
             <p className="mt-4 text-[#6C6863] text-base sm:text-lg max-w-3xl font-light leading-relaxed">
-              Speak directly with our surface team. Inquire about porcelain slabs, wall and floor tiles, sample orders, or technical details for your renovation.
+              Ask about porcelain slabs, wall and floor tiles, sample orders or the technical details of your renovation.
             </p>
           </motion.div>
 
@@ -142,10 +142,10 @@ export default function ContactPage() {
             >
               <div className="mb-8 pb-6 border-b border-[#1A1A1A]/10">
                 <h2 className="text-2xl sm:text-3xl font-serif font-normal text-[#1A1A1A] tracking-tight">
-                  Send Us a Message
+                  Send a message
                 </h2>
                 <p className="text-xs text-[#6C6863] mt-2 font-normal leading-relaxed">
-                  Share your project dimensions, rooms, or surface questions. We respond within one business day.
+                  Send your room sizes, the surfaces you are replacing or any question. We reply within one business day.
                 </p>
               </div>
 
@@ -272,24 +272,24 @@ export default function ContactPage() {
                         <option value="Countertops">Kitchen Island Countertops &amp; Returns</option>
                         <option value="Backsplash & Wall Tile">Backsplash &amp; Full Height Wall Cladding</option>
                         <option value="Flooring">Large-Format Vitrified Flooring</option>
-                        <option value="Full Package">Full Monolithic Surface Package</option>
+                        <option value="Full Package">Countertops, walls and floors together</option>
                       </select>
                     </div>
 
                     <div>
                       <label className="block text-[11px] uppercase tracking-[0.2em] text-[#1A1A1A] font-medium mb-2 font-sans">
-                        Mineral Technology
+                        Material
                       </label>
                       <select
                         value={material}
                         onChange={(e) => setMaterial(e.target.value)}
                         className="w-full bg-[#FAF8F5] border border-[#E8E4DC] px-4 py-3 text-sm text-[#1A1A1A] focus:outline-none focus:border-[#1A1A1A] transition-colors cursor-pointer"
                       >
-                        <option value="Vitrified Porcelain (9mm)">Vitrified Porcelain (Contractor Wet-Saw)</option>
-                        <option value="Natural Granite">Dense Volcanic Granite</option>
-                        <option value="Engineered Quartz">Zero-Sealing Engineered Quartz</option>
-                        <option value="Metamorphic Quartzite">Crown-Jewel Metamorphic Quartzite</option>
-                        <option value="Multi-Material Coordination">Multi-Material Coordination Package</option>
+                        <option value="Vitrified Porcelain (9mm)">9 mm porcelain</option>
+                        <option value="Natural Granite">Granite</option>
+                        <option value="Engineered Quartz">Quartz</option>
+                        <option value="Metamorphic Quartzite">Quartzite</option>
+                        <option value="Multi-Material Coordination">More than one material</option>
                       </select>
                     </div>
                   </div>
@@ -377,7 +377,7 @@ export default function ContactPage() {
               <div className="bg-white border border-[#1A1A1A]/10 p-8 shadow-sm space-y-6">
                 <div>
                   <div className="text-[11px] uppercase tracking-[0.25em] text-bronze font-sans font-medium mb-1">
-                    Direct Concierge
+                    Email and phone
                   </div>
                   <h3 className="text-2xl font-serif font-normal text-[#1A1A1A]">
                     Customer &amp; Trade Inquiries
@@ -426,7 +426,7 @@ export default function ContactPage() {
               {/* Concierge Desk 2: Direct Consultation & Swatches */}
               <div className="bg-[#FAF8F5] border border-[#1A1A1A]/10 p-8 space-y-5">
                 <h3 className="text-xl font-serif font-normal text-[#1A1A1A]">
-                  Direct Consultation
+                  Book a consultation
                 </h3>
                 <p className="text-xs text-[#6C6863] leading-relaxed">
                   Have questions about slab formats, veining patterns, or installation? Schedule a call or request swatches.
@@ -440,7 +440,7 @@ export default function ContactPage() {
                     className="shimmer-liquid-sheen relative overflow-hidden w-full py-3.5 bg-[#1A1A1A] hover:bg-black text-white text-xs uppercase tracking-[0.2em] font-medium flex items-center justify-center gap-2 shadow-sm hover:shadow-lg transition-all cursor-pointer"
                   >
                     <Calendar className="w-3.5 h-3.5" />
-                    <span>Schedule 15-Min Call</span>
+                    <span>Book a 15-minute call</span>
                   </motion.button>
 
                   <motion.button
@@ -462,10 +462,10 @@ export default function ContactPage() {
                   <span>Direct Delivery</span>
                 </div>
                 <h4 className="text-lg font-serif font-normal text-[#1A1A1A]">
-                  Safe Packaging &amp; Transit
+                  Packaging and delivery
                 </h4>
                 <p className="text-xs text-[#6C6863] leading-relaxed">
-                  Slabs and tiles are packaged in reinforced timber frames and delivered with liftgate freight directly to your home or contractor's site nationwide.
+                  Slabs and tiles are packaged in reinforced timber frames and delivered with liftgate freight directly to your home or contractor&apos;s site nationwide.
                 </p>
               </div>
             </motion.div>
@@ -485,11 +485,11 @@ export default function ContactPage() {
                   Technical Specifications
                 </div>
                 <h3 className="text-3xl sm:text-4xl font-serif font-normal text-[#1A1A1A] tracking-tight">
-                  Frequently Specified Details
+                  Questions from the trade
                 </h3>
               </div>
               <p className="text-sm text-[#6C6863] max-w-lg font-light leading-relaxed">
-                Key questions answered for general contractors, kitchen designers, and architects specifying Carrara &amp; Clay vitrified porcelain.
+                What contractors, kitchen designers and architects ask before they specify our porcelain.
               </p>
             </div>
 
@@ -499,7 +499,7 @@ export default function ContactPage() {
                   Can our tile contractor install 9mm porcelain?
                 </h4>
                 <p className="text-xs text-[#6C6863] leading-relaxed">
-                  Yes. Carrara &amp; Clay calibrated 9mm mass is engineered specifically for installation by tile setters and general contractors using standard continuous-rim diamond wet saws. No expensive specialized stone fabrication shop waits.
+                  Yes. The 9 mm slabs are made to be cut and set by tile setters and general contractors with a standard continuous-rim diamond wet saw. You do not need a stone fabricator.
                 </p>
               </div>
 
@@ -514,10 +514,10 @@ export default function ContactPage() {
 
               <div className="border border-[#1A1A1A]/10 bg-white p-8 space-y-3">
                 <h4 className="text-lg font-serif text-[#1A1A1A] font-normal">
-                  Do you provide trade &amp; architect submittals?
+                  Can you send samples and technical data?
                 </h4>
                 <p className="text-xs text-[#6C6863] leading-relaxed">
-                  Yes. Physical sample swatch boxes, ASTM technical certifications, and high-resolution CAD texture maps are shipped via express courier to homeowners, architects, and trade partners.
+                  Yes. We ship sample swatches to homeowners, architects and trade buyers, and email technical data for any design on request.
                 </p>
               </div>
             </div>

@@ -18,13 +18,33 @@ export function InCommonFooter({
 }: InCommonFooterProps) {
   const [email, setEmail] = useState('');
   const [subscribed, setSubscribed] = useState(false);
+  const [subscribeFailed, setSubscribeFailed] = useState(false);
 
-  const handleNewsletterSubmit = (e: React.FormEvent) => {
+  const handleNewsletterSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (email.trim() && email.includes('@')) {
+    const address = email.trim();
+    if (!address.includes('@')) return;
+    setSubscribeFailed(false);
+    try {
+      const res = await fetch('/api/quote', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: 'Newsletter subscriber',
+          email: address,
+          phone: '',
+          sqFt: 0,
+          materialName: 'Newsletter signup',
+          edgeProfile: 'n/a',
+          addons: [],
+          totalEstimate: 0,
+        }),
+      });
+      if (!res.ok) throw new Error(`Request failed with ${res.status}`);
       setSubscribed(true);
-      setTimeout(() => setSubscribed(false), 6000);
       setEmail('');
+    } catch {
+      setSubscribeFailed(true);
     }
   };
 
@@ -47,17 +67,17 @@ export function InCommonFooter({
               </h4>
             </Link>
             <span className="text-[11px] uppercase tracking-[0.25em] text-[#766A60] font-sans font-medium block">
-              Architectural Surfaces Atelier
+              Porcelain slabs and tiles
             </span>
             <p className="text-sm text-[#6C6863] max-w-md leading-relaxed font-normal">
-              Curated architectural surfaces across four mineral technologies: vitrified porcelain, natural granite, engineered quartz, and metamorphic quartzite. Monolithic slabs and calibrated tiles delivered directly to residential and commercial jobsites nationwide.
+              9 mm porcelain countertop slabs and matching floor and wall tiles, with granite, quartz and quartzite slabs alongside. Shipped direct to homes and job sites nationwide.
             </p>
           </div>
 
           {/* Direct Ordering & Inquiries Desk (3 cols) */}
           <div className="lg:col-span-3 space-y-2.5 text-sm text-[#6C6863] font-normal">
             <span className="text-xs uppercase tracking-[0.2em] text-[#1A1A1A] font-semibold block mb-3 font-sans">
-              Orders &amp; Architectural Inquiries
+              Orders and questions
             </span>
             <a
               href="mailto:concierge@carraraclay.com"
@@ -81,10 +101,10 @@ export function InCommonFooter({
           {/* Quick Direct Actions (4 cols) */}
           <div className="lg:col-span-4 space-y-4 font-sans text-xs">
             <span className="text-xs uppercase tracking-[0.2em] text-[#1A1A1A] font-semibold block font-sans">
-              Direct Project Orders
+              Samples and consultations
             </span>
             <p className="text-sm text-[#6C6863] font-normal leading-relaxed">
-              Slabs and tiles delivered safely nationwide. Speak with our team or order sample swatches.
+              Order swatches of any design, or book a call to plan a project.
             </p>
             <div className="flex flex-wrap items-center gap-6 pt-1">
               <motion.button
@@ -118,10 +138,10 @@ export function InCommonFooter({
           {/* Direct Email Digest (5 cols) */}
           <div className="lg:col-span-5 max-w-md">
             <span className="text-xs uppercase tracking-[0.2em] text-[#1A1A1A] font-semibold block mb-2 font-sans">
-              Architectural Updates
+              Newsletter
             </span>
             <p className="text-sm text-[#6C6863] mb-4 font-normal leading-relaxed">
-              Subscribe for new container arrivals, bookmatched quarry releases, and technical architectural updates.
+              New designs and stock arrivals, by email.
             </p>
             <form onSubmit={handleNewsletterSubmit} className="space-y-2">
               <div className="flex border border-[#1A1A1A] bg-white">
@@ -139,17 +159,21 @@ export function InCommonFooter({
                   type="submit"
                   className="shimmer-liquid-sheen relative overflow-hidden px-6 py-2.5 bg-[#FAF8F5] border-l border-[#1A1A1A] text-[#1A1A1A] text-xs uppercase tracking-[0.2em] font-medium hover:bg-[#EFECE6] transition-colors cursor-pointer"
                 >
-                  Join
+                  Subscribe
                 </motion.button>
               </div>
               {subscribed ? (
                 <p className="text-xs text-emerald-800 flex items-center gap-1.5 font-medium pt-1">
                   <CheckCircle2 className="w-3.5 h-3.5" />
-                  <span>Thank you for subscribing. We will be in touch with new collections.</span>
+                  <span>You are subscribed. New designs will arrive by email.</span>
+                </p>
+              ) : subscribeFailed ? (
+                <p role="alert" className="text-xs text-red-800 pt-0.5">
+                  That did not go through. Check the address and try again.
                 </p>
               ) : (
                 <p className="text-xs text-[#766A60] pt-0.5">
-                  Direct trade communications. Zero promotional noise.
+                  Unsubscribe from any email.
                 </p>
               )}
             </form>
@@ -236,6 +260,12 @@ export function InCommonFooter({
               >
                 Room Visualizer
               </Link>
+              <Link
+                href="/wholesale"
+                className="block hover:text-[#1A1A1A] transition-colors font-medium text-[#1A1A1A]"
+              >
+                Wholesale and trade accounts
+              </Link>
               <button
                 onClick={() => onOpenBookCall({ service: 'Sample Swatch Request' })}
                 className="block hover:text-[#1A1A1A] text-left cursor-pointer transition-colors"
@@ -252,13 +282,13 @@ export function InCommonFooter({
                 href="/contact"
                 className="block hover:text-[#1A1A1A] transition-colors"
               >
-                Contact Atelier &amp; Inquiries
+                Contact us
               </Link>
               <Link
                 href="/#usp-section"
                 className="block hover:text-[#1A1A1A] transition-colors"
               >
-                Material Comparison
+                Porcelain against natural stone
               </Link>
             </div>
           </div>
@@ -266,7 +296,7 @@ export function InCommonFooter({
 
         {/* Bottom Bar: Clean Copyright & Legal */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-[11px] text-[#766A60] gap-4 font-sans">
-          <p>© 2026 Carrara &amp; Clay. Architectural Surfaces &amp; Slabs. All rights reserved.</p>
+          <p>© 2026 Carrara &amp; Clay. Porcelain slabs and tiles. All rights reserved.</p>
           <div className="flex items-center space-x-6 text-[11px]">
             <span className="hover:text-[#1A1A1A] cursor-pointer transition-colors">Privacy Policy</span>
             <span>·</span>

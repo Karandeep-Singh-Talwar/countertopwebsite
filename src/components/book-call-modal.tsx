@@ -22,6 +22,7 @@ export function BookCallModal({
 }: BookCallModalProps) {
   const [step, setStep] = useState<number>(1);
   const [isSubmitting, setIsSubmitting] = useState<boolean>(false);
+  const [submitError, setSubmitError] = useState<string>('');
   const [bookingSuccess, setBookingSuccess] = useState<boolean>(false);
   const [confirmedBookingId, setConfirmedBookingId] = useState<string>('');
 
@@ -59,6 +60,7 @@ export function BookCallModal({
     if (!name || !email || !phone) return;
 
     setIsSubmitting(true);
+    setSubmitError('');
     try {
       const res = await fetch('/api/book-call', {
         method: 'POST',
@@ -84,13 +86,10 @@ export function BookCallModal({
         setBookingSuccess(true);
         fireCelebration();
       } else {
-        alert(result.error || 'Please call our hotline directly.');
+        setSubmitError(result.error || 'Your request did not go through. Check the fields and send it again.');
       }
-    } catch (err) {
-      console.error('Booking failed', err);
-      setConfirmedBookingId('VRN-' + Math.floor(1000 + Math.random() * 9000));
-      setBookingSuccess(true);
-      fireCelebration();
+    } catch {
+      setSubmitError('Your request did not go through. Check your connection and send it again.');
     } finally {
       setIsSubmitting(false);
     }
@@ -159,7 +158,7 @@ export function BookCallModal({
                   Schedule Your Porcelain Surface Consultation
                 </h3>
                 <p className="text-xs text-[#6C6863] mt-1">
-                  Connect with a certified porcelain surface specialist. Review layout dimensions, match backsplash tiles to live slab veining, and lock in factory-direct pricing.
+                  Talk to a porcelain specialist about your layout, match backsplash tiles to the slab veining, and get direct pricing for your project.
                 </p>
               </div>
 
@@ -375,7 +374,7 @@ export function BookCallModal({
 
                     <div>
                       <label className="block text-xs font-medium uppercase tracking-[0.18em] text-[#1A1A1A] mb-1">
-                        Email Address (for calendar invite) *
+                        Email Address *
                       </label>
                       <input
                         type="email"
@@ -404,7 +403,7 @@ export function BookCallModal({
 
                   <div>
                     <label className="block text-xs font-medium uppercase tracking-[0.18em] text-[#1A1A1A] mb-1">
-                      Kitchen Floorplan Notes or Specific Slabs
+                      Room sizes or slabs you like
                     </label>
                     <textarea
                       rows={2}
@@ -422,6 +421,12 @@ export function BookCallModal({
                     </div>
                     <span className="text-bronze font-medium uppercase tracking-[0.2em] text-[11px]">100% Free</span>
                   </div>
+
+                  {submitError && (
+                    <p role="alert" className="text-xs text-red-800">
+                      {submitError}
+                    </p>
+                  )}
 
                   <div className="pt-2 flex justify-between items-center">
                     <button
@@ -465,12 +470,12 @@ export function BookCallModal({
               </div>
 
               <h3 className="text-2xl font-serif font-normal text-[#1A1A1A] mb-2">
-                Your Consultation is Confirmed!
+                Your call request is in
               </h3>
 
               <p className="text-xs text-[#6C6863] max-w-md mx-auto mb-6">
-                Thank you, <strong>{name}</strong>. A porcelain surface specialist has reserved your slot for{' '}
-                <strong>{selectedDate} ({selectedTime})</strong>. A calendar invite has been sent to <u>{email}</u>.
+                Thank you, <strong>{name}</strong>. We will confirm your slot for{' '}
+                <strong>{selectedDate} ({selectedTime})</strong> by email at <u>{email}</u> within one business day.
               </p>
 
               <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
@@ -485,7 +490,7 @@ export function BookCallModal({
                   onClick={resetForm}
                   className="w-full sm:w-auto px-6 py-2.5 bg-[#1A1A1A] hover:bg-black text-white cursor-pointer text-xs font-medium uppercase tracking-[0.2em]"
                 >
-                  Return to Site
+                  Close
                 </button>
               </div>
             </div>

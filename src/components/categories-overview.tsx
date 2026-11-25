@@ -21,8 +21,9 @@ export function CategoriesOverview({
       title: 'Countertops',
       tagline: 'Porcelain · Granite · Quartz · Quartzite',
       description:
-        'Engineered for chef islands, perimeter counters, and waterfall returns. Choose between contractor-friendly 9mm vitrified porcelain, dense natural volcanic granite, zero-maintenance quartz, and crown-jewel metamorphic quartzite.',
+        'Slabs for islands, perimeter counters and waterfall ends. 9 mm porcelain your tile contractor can cut, or granite, quartz and quartzite.',
       image: '/catalog/products/kitchen_countertops_hero.jpg',
+      cta: 'See countertops',
     },
     {
       id: 'backsplash-walltile',
@@ -30,8 +31,9 @@ export function CategoriesOverview({
       title: 'Backsplash & Wall Tile',
       tagline: 'Porcelain · Granite · Quartz · Quartzite',
       description:
-        'Run continuous uninterrupted veining from countertop up to ceiling or clad master bathroom showers in monolithic stone. Zero porous grout lines to scrub and 100% moisture barrier.',
+        'Run the same veining from the countertop up to the ceiling, or clad a shower floor to ceiling. Large tiles mean few grout lines to scrub.',
       image: '/catalog/products/backsplash_walltile_hero.jpg',
+      cta: 'See wall tiles',
     },
     {
       id: 'flooring',
@@ -39,8 +41,9 @@ export function CategoriesOverview({
       title: 'Flooring',
       tagline: 'Porcelain · Granite · Quartz · Quartzite',
       description:
-        'Harmonize your entire open-concept floor plan. Large-format 600×1200mm vitrified tiles, granite pavers, and quartzite floor stones engineered for heavy residential and commercial foot traffic.',
+        'One floor through the whole open plan. 600×1200 mm porcelain tiles, granite pavers and quartzite, rated for heavy foot traffic in homes and shops.',
       image: '/catalog/products/flooring_hero.jpg',
+      cta: 'See flooring',
     },
   ];
 
@@ -65,7 +68,7 @@ export function CategoriesOverview({
           </div>
 
           <p className="text-[#6C6863] text-base sm:text-lg max-w-xl font-normal leading-relaxed">
-            Curated across four core mineral technologies: Porcelain, Granite, Quartz, and Quartzite for comprehensive interior continuity.
+            Every application comes in four materials: porcelain, granite, quartz and quartzite.
           </p>
         </motion.div>
 
@@ -119,7 +122,7 @@ export function CategoriesOverview({
                   href={cat.href}
                   className="inline-flex items-center text-xs uppercase tracking-[0.2em] font-medium text-[#1A1A1A] hover:text-bronze group/link py-1 border-b border-[#1A1A1A]/30 hover:border-[#1A1A1A] transition-colors cursor-pointer"
                 >
-                  <span>Explore Collection</span>
+                  <span>{cat.cta}</span>
                 </Link>
               </div>
             </motion.div>

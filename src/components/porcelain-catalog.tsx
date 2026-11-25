@@ -45,6 +45,14 @@ export function PorcelainCatalog({
     };
   }, []);
 
+  // Deep link from the wholesale colour tiles: /porcelain-countertops?palette=green
+  useEffect(() => {
+    const requested = new URLSearchParams(window.location.search).get('palette');
+    if (requested === 'white' || requested === 'green' || requested === 'black' || requested === 'earth' || requested === 'blue') {
+      setSelectedPalette(requested);
+    }
+  }, []);
+
   const handleOpenMaterial = (mat: PorcelainMaterial) => {
     setActiveMaterial(mat);
     setActiveFaceId('room');
@@ -106,13 +114,13 @@ export function PorcelainCatalog({
         <div className="mb-16 pb-8 border-b border-[#1A1A1A]/10">
           <div className="max-w-3xl">
             <div className="text-xs uppercase tracking-[0.25em] text-[#6C6863] mb-3 font-sans tabular-nums">
-              Architectural Vitrified Collection
+              {countertopMaterials.length} designs, one 9 mm format
             </div>
             <h2 className="text-4xl sm:text-5xl md:text-6xl font-serif font-normal tracking-tight text-[#1A1A1A] leading-[1.05]">
               High Gloss Vitrified <span className="italic font-light text-bronze">Porcelain Slabs</span>
             </h2>
             <p className="mt-4 text-[#6C6863] text-base sm:text-lg font-normal leading-relaxed">
-              600×1200mm (24×48 in) monolithic 9mm porcelain slabs. Engineered for kitchen countertops, island waterfalls, backsplashes, and unbroken floor continuity.
+600×1200 mm (24×48 in) slabs, 9 mm thick, for countertops, island waterfalls and backsplashes. Most designs also come as matching floor tile.
             </p>
           </div>
         </div>
@@ -146,7 +154,7 @@ export function PorcelainCatalog({
           </div>
 
           <div className="text-xs text-[#766A60] font-sans tabular-nums tracking-wider">
-            Showing <span className="font-semibold text-[#1A1A1A]">{filteredMaterials.length}</span> curated vitrified designs
+            Showing <span className="font-semibold text-[#1A1A1A]">{filteredMaterials.length}</span> designs
           </div>
         </div>
 
@@ -200,7 +208,7 @@ export function PorcelainCatalog({
                 </div>
 
                 <div className="pt-4 flex items-center gap-2 text-xs uppercase tracking-[0.18em] font-medium text-[#1A1A1A]">
-                  <span>View Material Specs</span>
+                  <span>See specs</span>
                 </div>
               </motion.div>
             );
@@ -211,10 +219,10 @@ export function PorcelainCatalog({
         <div className="mt-28 pt-16 pb-12 border-t border-b border-[#1A1A1A]/10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
           <div className="max-w-2xl">
             <h4 className="text-3xl sm:text-4xl font-serif font-light tracking-tight text-[#1A1A1A]">
-              Need Full Architectural Crates or CAD Layouts?
+              Full crates for trade buyers
             </h4>
             <p className="mt-3 text-[15px] text-[#59534E] font-light leading-relaxed">
-              We deliver full crates and custom cuts directly to homes and jobsites nationwide. Speak with our surface specialists or order samples for your project.
+              Developers, contractors, fabricators and bulk buyers order by the crate through a trade account, with freight quoted to the site.
             </p>
           </div>
 
@@ -226,13 +234,13 @@ export function PorcelainCatalog({
               <Sparkles className="w-4 h-4" />
               <span>Request Swatches</span>
             </button>
-            <button
-              onClick={() => onOpenBookCall({ service: 'Contractor Porcelain Installation Consultation' })}
-              className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] font-medium text-[#59534E] hover:text-[#1A1A1A] py-1 border-b border-[#1A1A1A]/20 hover:border-[#1A1A1A] transition-colors cursor-pointer"
+            <Link
+              href="/wholesale#trade-account"
+              className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] font-medium text-[#59534E] hover:text-[#1A1A1A] py-1 border-b border-[#1A1A1A]/20 hover:border-[#1A1A1A] transition-colors"
             >
               <Calendar className="w-4 h-4" />
-              <span>Book Contractor Call</span>
-            </button>
+              <span>Open a trade account</span>
+            </Link>
           </div>
         </div>
 
@@ -342,7 +350,7 @@ export function PorcelainCatalog({
                         <span className="text-[#766A60] uppercase tracking-wider">
                           Non-Repeating Faces ({activeMaterial.randomFaces} continuous):
                         </span>
-                        <span className="text-bronze font-medium text-[11px]">Click face to inspect</span>
+                        <span className="text-bronze font-medium text-[11px]">Select a face to view it</span>
                       </div>
                       <div className="grid grid-cols-4 gap-2">
                         {galleryImages
@@ -415,7 +423,7 @@ export function PorcelainCatalog({
                       className="w-full py-3 bg-[#C5A880]/15 border border-[#C5A880]/60 text-[#1A1A1A] hover:bg-[#C5A880]/25 text-xs uppercase tracking-[0.2em] font-medium transition-all cursor-pointer flex items-center justify-center gap-2 text-center"
                     >
                       <Sparkles className="w-3.5 h-3.5 text-[#A67C52]" />
-                      Visualize in Your Room (AI)
+                      See it in your room
                     </Link>
                     <div className="flex items-center gap-4">
                       <button
@@ -425,7 +433,7 @@ export function PorcelainCatalog({
                         }}
                         className="flex-1 py-3 bg-[#1A1A1A] hover:bg-bronze text-white text-xs uppercase tracking-[0.2em] font-medium transition cursor-pointer"
                       >
-                        Request Sample
+                        Request a swatch
                       </button>
                       <button
                         onClick={() => {
@@ -434,7 +442,7 @@ export function PorcelainCatalog({
                         }}
                         className="flex-1 py-3 border border-[#1A1A1A] text-[#1A1A1A] hover:bg-[#1A1A1A] hover:text-white text-xs uppercase tracking-[0.2em] font-medium transition cursor-pointer"
                       >
-                        Book Call
+                        Book a consultation
                       </button>
                     </div>
                   </div>

@@ -75,13 +75,13 @@ export default function PorcelainTilesPage() {
         <section className="max-w-[1680px] mx-auto px-6 md:px-12 py-16 md:py-24 border-b border-[#1A1A1A]/10">
           <div className="max-w-4xl">
             <div className="text-xs uppercase tracking-[0.25em] text-[#766A60] mb-3 font-sans font-medium">
-              Architectural Continuity Sizing
+              Floor and wall tiles
             </div>
             <h1 className="text-4xl sm:text-6xl md:text-7xl font-serif font-normal tracking-tight text-[#1A1A1A] leading-[1.05]">
               Porcelain Tiles <span className="italic font-light text-bronze">Catalogue</span>
             </h1>
             <p className="mt-6 text-[#6C6863] text-base sm:text-lg font-normal leading-relaxed">
-              Large-format 600×1200mm (24"×48") and 600×600mm (24"×24") vitrified floor and wall tiles. Pressed with the exact same high-gloss and silk glazes as our porcelain countertops, allowing unbroken material continuity across your floors, feature walls, shower enclosures, and exterior terraces.
+              600×1200 mm (24×48 in) and 600×600 mm (24×24 in) porcelain tiles, pressed in the same glazes as our countertop slabs. The floor, the shower and the terrace can match the kitchen counter.
             </p>
 
             {/* Open Crate & Tile Packaging Console (ZERO BOXES) */}
@@ -89,7 +89,7 @@ export default function PorcelainTilesPage() {
               <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-8">
                 <div>
                   <div className="text-xs uppercase tracking-[0.2em] text-[#6C6863] font-sans font-medium mb-1">
-                    Jobsite Crate Packaging Calculator
+                    How many boxes you need
                   </div>
                   <div className="text-sm text-[#6C6863] font-normal leading-relaxed">
                     Standard crate box: 2 pcs (15.5 sq.ft / 1.44 m²) · 29 kg per freight box
@@ -119,13 +119,13 @@ export default function PorcelainTilesPage() {
                 </div>
                 <div>
                   <div className="text-3xl font-serif text-[#1A1A1A] font-normal">{totalWeightKg} kg</div>
-                  <div className="text-xs uppercase tracking-[0.2em] text-[#6C6863] mt-1 font-medium">Pallet Mass</div>
+                  <div className="text-xs uppercase tracking-[0.2em] text-[#6C6863] mt-1 font-medium">Total weight</div>
                   <div className="text-xs text-[#6C6863] mt-0.5">~{Math.round(totalWeightKg * 2.204)} lbs freight</div>
                 </div>
                 <div>
-                  <div className="text-3xl font-serif text-[#1A1A1A] font-normal">Direct Transit</div>
-                  <div className="text-xs uppercase tracking-[0.2em] text-[#6C6863] mt-1 font-medium">Safe Delivery</div>
-                  <div className="text-xs text-[#6C6863] mt-0.5">Delivered to home or jobsite</div>
+                  <div className="text-3xl font-serif text-[#1A1A1A] font-normal">Liftgate</div>
+                  <div className="text-xs uppercase tracking-[0.2em] text-[#6C6863] mt-1 font-medium">Delivery</div>
+                  <div className="text-xs text-[#6C6863] mt-0.5">To your driveway or jobsite</div>
                 </div>
                 <div className="flex items-end">
                   <button
@@ -152,7 +152,7 @@ export default function PorcelainTilesPage() {
               ].map((tab) => (
                 <button
                   key={tab.id}
-                  onClick={() => setSelectedFormat(tab.id as any)}
+                  onClick={() => setSelectedFormat(tab.id as typeof selectedFormat)}
                   className={`py-1 relative transition-colors cursor-pointer ${
                     selectedFormat === tab.id
                       ? 'text-[#1A1A1A] font-medium'
@@ -168,7 +168,7 @@ export default function PorcelainTilesPage() {
             </div>
 
             <div className="text-xs text-[#766A60] font-sans tabular-nums tracking-wider">
-              Showing <span className="font-semibold text-[#1A1A1A]">{tileItems.length}</span> matching vitrified architectural tiles
+              Showing <span className="font-semibold text-[#1A1A1A]">{tileItems.length}</span> tile designs
             </div>
           </div>
 
@@ -217,7 +217,7 @@ export default function PorcelainTilesPage() {
                 </div>
 
                 <div className="pt-4 flex items-center gap-2 text-xs uppercase tracking-[0.18em] font-medium text-[#1A1A1A]">
-                  <span>View Tile Specifications</span>
+                  <span>See specs</span>
                 </div>
               </motion.div>
             ))}
@@ -258,7 +258,7 @@ export default function PorcelainTilesPage() {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
                   <div className="absolute bottom-8 left-8 right-8 text-white">
                     <span className="text-[11px] uppercase tracking-[0.25em] text-champagne block mb-2 font-sans tabular-nums">
-                      Architectural Tile Series
+                      Porcelain tile
                     </span>
                     <h4 className="text-3xl sm:text-4xl font-serif font-light tracking-tight">{activeMaterial.name}</h4>
                     <p className="text-xs text-white/70 mt-1 font-light">600×1200mm &amp; 600×600mm Vitrified Tile</p>
@@ -313,7 +313,7 @@ export default function PorcelainTilesPage() {
                       }}
                       className="flex-1 py-3 border border-[#1A1A1A] text-[#1A1A1A] hover:bg-[#1A1A1A] hover:text-white text-xs uppercase tracking-[0.2em] font-medium transition cursor-pointer"
                     >
-                      Book Consultation
+                      Book a consultation
                     </button>
                   </div>
                 </div>

@@ -38,9 +38,9 @@ export default function FlooringPage() {
         <MaterialsCatalogView
           category="flooring"
           categoryNumber="03"
-          categoryTitle="Architectural Flooring"
+          categoryTitle="Floor Tiles and Slabs"
           categoryTagline="High-Traffic Vitrified Pavers, Large-Format Slabs, & Polished Natural Stone"
-          categoryDescription="Unify your interior floor plan with expansive, low-maintenance surfaces. Choose between PEI IV/V vitrified porcelain tiles, indestructible natural granite pavers, monolithic quartz tiles, and crystalline quartzite."
+          categoryDescription="600×1200 mm porcelain floor tiles rated PEI IV, plus granite pavers, quartz tiles and quartzite, so one floor runs through the whole plan."
           heroImage="/catalog/products/flooring_hero.jpg"
           initialMaterial="porcelain"
           onOpenQuoteModal={handleOpenQuoteModal}

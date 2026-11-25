@@ -15,8 +15,8 @@ const playfairDisplay = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Carrara & Clay | Luxury Architectural Countertops, Wall Surfaces & Flooring",
-  description: "Curated architectural surfaces and slabs across vitrified porcelain, natural granite, engineered quartz, and metamorphic quartzite for luxury countertops, backsplashes, and flooring.",
+  title: "Carrara & Clay | 9 mm Porcelain Countertops and Matching Floor Tiles",
+  description: "9 mm porcelain countertop slabs and matching floor and wall tiles your own tile contractor can install, plus granite, quartz and quartzite. Shipped direct nationwide.",
   keywords: "porcelain countertops, quartzite slabs, granite countertops, quartz surfaces, architectural tiles, kitchen islands, backsplash tiles, large format tiles",
 };
 

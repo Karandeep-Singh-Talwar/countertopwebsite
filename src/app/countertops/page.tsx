@@ -38,9 +38,9 @@ export default function CountertopsPage() {
         <MaterialsCatalogView
           category="countertops"
           categoryNumber="01"
-          categoryTitle="Architectural Countertops"
+          categoryTitle="Countertops and Islands"
           categoryTagline="Monolithic Slabs for Kitchen Islands, Waterfall Edges, & Vanity Surfaces"
-          categoryDescription="Discover premium countertop slabs across four distinct mineral technologies: contractor-friendly 9mm vitrified porcelain, timeless igneous granite, non-porous engineered quartz, and exotic metamorphic quartzite."
+          categoryDescription="Countertop slabs in four materials: 9 mm porcelain your tile contractor cuts on site, granite, quartz that never needs sealing, and quartzite."
           heroImage="/catalog/products/kitchen_countertops_hero.jpg"
           initialMaterial="porcelain"
           onOpenQuoteModal={handleOpenQuoteModal}

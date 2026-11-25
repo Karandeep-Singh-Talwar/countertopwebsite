@@ -85,10 +85,10 @@ export function InCommonNav({
   const openResourcesWip = () => {
     setWipModal({
       open: true,
-      title: 'Website Updates',
-      subtitle: 'Architectural Resource Library',
+      title: 'Resources',
+      subtitle: 'Spec sheets and install guides',
       description:
-        'WE ARE CURRENTLY CURATING OUR ARCHITECTURAL SPECIFICATION GUIDES, CONTRACTOR WET-SAW MANUALS, ASTM DURABILITY CERTIFICATES, AND FREIGHT DISPATCH PROTOCOLS. WE APOLOGIZE FOR ANY TEMPORARY INCONVENIENCE. THE COMPLETE REPOSITORY WILL BE ACCESSIBLE SHORTLY. THANK YOU IN ADVANCE FOR YOUR UNDERSTANDING.',
+        'We are still writing the spec sheets, cutting guides and test certificates for this page. If you need one of them now, send us a request and we will email it to you.',
     });
   };
 
@@ -315,7 +315,17 @@ export function InCommonNav({
             <span>Resources</span>
           </button>
 
-          {/* 4. Contact Us */}
+          {/* 4. Wholesale */}
+          <Link
+            href="/wholesale"
+            className={`inline-flex items-center gap-1.5 py-1.5 cursor-pointer transition-opacity duration-200 hover:opacity-70 ${
+              pathname === '/wholesale' ? 'text-bronze font-semibold' : ''
+            }`}
+          >
+            <span>Wholesale</span>
+          </Link>
+
+          {/* 5. Contact Us */}
           <Link
             href="/contact"
             className={`inline-flex items-center gap-1.5 py-1.5 cursor-pointer transition-opacity duration-200 hover:opacity-70 ${
@@ -417,8 +427,18 @@ export function InCommonNav({
               className="w-full flex items-center justify-between text-left py-1 text-xs tracking-[0.22em] font-medium text-[#1A1A1A] cursor-pointer"
             >
               <span>Resources</span>
-              <span className="text-[11px] text-bronze font-sans tracking-widest uppercase">In Calibration</span>
             </button>
+          </div>
+
+          {/* Wholesale */}
+          <div className="border-b border-[#E8E4DC] pb-4">
+            <Link
+              href="/wholesale"
+              onClick={() => setMobileMenuOpen(false)}
+              className="w-full flex items-center justify-between text-left py-1 text-xs tracking-[0.22em] font-medium text-[#1A1A1A] cursor-pointer"
+            >
+              <span>Wholesale</span>
+            </Link>
           </div>
 
           {/* Contact Us */}
@@ -493,14 +513,8 @@ export function InCommonNav({
                     {wipModal.subtitle}
                   </div>
 
-                  {/* Uppercase Tracked Notice (Petersham Typography Style) */}
-                  <div className="max-w-md text-[11px] sm:text-xs font-sans uppercase tracking-[0.2em] text-[#59534E] leading-relaxed">
+                  <p className="max-w-md text-sm font-sans text-[#59534E] leading-relaxed">
                     {wipModal.description}
-                  </div>
-
-                  {/* Classical Italic Assurance */}
-                  <p className="mt-4 text-xs font-serif italic text-[#1A1A1A]">
-                    Connect directly with our advisory desk for instant material specifications.
                   </p>
 
                   {/* Action Buttons */}
@@ -508,17 +522,17 @@ export function InCommonNav({
                     <button
                       onClick={() => {
                         setWipModal(null);
-                        onOpenBookCall({ service: `${wipModal.subtitle} Inquiry` });
+                        onOpenBookCall({ service: 'Spec sheet request' });
                       }}
                       className="w-full sm:w-auto px-8 py-3 bg-[#1A1A1A] hover:bg-black text-[#FAF8F5] text-xs uppercase tracking-[0.25em] font-medium transition-colors cursor-pointer"
                     >
-                      Contact Us
+                      Request a spec sheet
                     </button>
                     <button
                       onClick={() => setWipModal(null)}
                       className="w-full sm:w-auto px-6 py-3 border border-[#1A1A1A]/30 hover:border-[#1A1A1A] text-[#1A1A1A] text-xs uppercase tracking-[0.25em] font-medium transition-colors cursor-pointer"
                     >
-                      Dismiss
+                      Close
                     </button>
                   </div>
                 </div>

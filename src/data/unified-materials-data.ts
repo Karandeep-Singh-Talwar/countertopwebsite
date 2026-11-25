@@ -115,7 +115,7 @@ export const UNIFIED_CATALOG: UnifiedMaterialProduct[] = [
     priceEstimate: 'Trade Inquiries Only',
     slabImage: '/catalog/products/slab_calcatta_extra.jpg',
     roomImage: '/catalog/products/room_calcatta_extra.jpg',
-    description: 'Iconic Italian Calacatta marble aesthetic with pure white porcelain base and flowing smoky charcoal river veins. Calibrated for seamless monolithic island waterfalls and full-height splashbacks.',
+    description: 'Iconic Italian Calacatta marble aesthetic with pure white porcelain base and flowing smoky charcoal river veins. Cut for island waterfalls and full-height splashbacks.',
     uspHighlight: 'Eliminates stone fabricator delays; installed with standard diamond wet saws.',
 
     specs: {
@@ -138,7 +138,7 @@ export const UNIFIED_CATALOG: UnifiedMaterialProduct[] = [
     priceEstimate: 'Trade Inquiries Only',
     slabImage: '/catalog/products/slab_amazonite.jpg',
     roomImage: '/catalog/products/room_amazonite.jpg',
-    description: 'Rare Brazilian crystalline turquoise-teal geological aesthetic with dramatic frost calcite breccia. Transforms kitchen bars and bathroom feature walls into showpieces.',
+    description: 'Rare Brazilian crystalline turquoise-teal geological aesthetic with dramatic frost calcite breccia. Used most on kitchen bars and bathroom feature walls.',
     uspHighlight: 'Exotic gemstone look without the fragile fissures or acid etching of natural stone.',
 
     specs: {
@@ -183,7 +183,7 @@ export const UNIFIED_CATALOG: UnifiedMaterialProduct[] = [
     priceEstimate: 'Trade Inquiries Only',
     slabImage: '/catalog/products/slab_volcano_green.jpg',
     roomImage: '/catalog/products/room_volcano_green.jpg',
-    description: 'Lush dark forest emerald base intertwined with magma-gold mineral fissures. Creates an opulent focal point for chef kitchens, wet bars, and master bathroom shower slabs.',
+    description: 'Lush dark forest emerald base intertwined with magma-gold mineral fissures. Used on chef kitchens, wet bars and shower walls.',
     uspHighlight: 'Direct wholesale freight to jobsite with zero middleman showroom markup.',
 
     specs: {
@@ -411,7 +411,7 @@ export const UNIFIED_CATALOG: UnifiedMaterialProduct[] = [
     slabImage: '/catalog/products/slab_calcatta_renoir.jpg',
     roomImage: '/catalog/products/room_calcatta_extra.jpg',
     description: 'Subtle feathered grey veining gracefully floating over an ethereal soft pearl-white base. The quiet luxury of Carrara Statuario without the acid etching or discoloration risks.',
-    uspHighlight: 'Perfect bookmatch pairing available for seamless waterfall island returns.',
+    uspHighlight: 'Available as bookmatched pairs for waterfall island ends.',
 
     specs: {
       hardness: '7 Mohs',
@@ -435,7 +435,7 @@ export const UNIFIED_CATALOG: UnifiedMaterialProduct[] = [
     priceEstimate: 'Trade Inquiries Only',
     slabImage: '/catalog/products/slab_fuji_gold.jpg',
     roomImage: '/catalog/products/kitchen_countertops_hero.jpg',
-    description: 'The pinnacle of luxury natural stone. Quarried in Ceará, Brazil, Taj Mahal features warm cream, champagne, and soft bronze veining with incredible translucent depth.',
+    description: 'Quarried in Ceará, Brazil. Taj Mahal has warm cream, champagne, and soft bronze veining with incredible translucent depth.',
     uspHighlight: 'Harder than granite; delivers marble softness with diamond scratch and heat resistance.',
 
     specs: {
@@ -481,7 +481,7 @@ export const UNIFIED_CATALOG: UnifiedMaterialProduct[] = [
     priceEstimate: 'Trade Inquiries Only',
     slabImage: '/catalog/products/slab_fusion_green.jpg',
     roomImage: '/catalog/products/room_soveraia_blue.jpg',
-    description: 'Breathtaking linear ocean currents in crystalline sapphire, turquoise, and soft ivory. Translucent quartz deposits can even be backlit for luminescent evening bar features.',
+    description: 'Long lines of sapphire, turquoise and soft ivory crystal. Translucent quartz deposits can even be backlit for luminescent evening bar features.',
     uspHighlight: 'Can be backlit with LED panels for translucent architectural bar and vanity highlights.',
 
     specs: {
@@ -504,7 +504,7 @@ export const UNIFIED_CATALOG: UnifiedMaterialProduct[] = [
     priceEstimate: 'Trade Inquiries Only',
     slabImage: '/catalog/products/slab_green_monet.jpg',
     roomImage: '/catalog/products/room_amazonite.jpg',
-    description: 'Deep malachite and jade crystalline body layered with soft white quartz currents and amber mineral veins. Transforms residential kitchens into gallery-grade architectural experiences.',
+    description: 'Deep malachite and jade crystalline body layered with soft white quartz currents and amber mineral veins. Polished to a mirror finish.',
     uspHighlight: 'Natural quartzite durability ensures no etching from wine, vinegar, or citrus.',
     specs: {
       hardness: '7.5 Mohs',

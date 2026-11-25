@@ -49,12 +49,12 @@ export function InCommonHero({
           transition={{ duration: 0.9, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
           className="max-w-4xl"
         >
-          <h1 className="text-white text-6xl sm:text-7xl md:text-8xl lg:text-9xl font-serif font-normal tracking-tight leading-[0.9] text-balance drop-shadow-sm">
+          <p className="text-white text-6xl sm:text-7xl md:text-8xl lg:text-9xl font-serif font-normal tracking-tight leading-[0.9] text-balance drop-shadow-sm">
             Carrara <span className="italic font-light text-champagne">&amp; Clay</span>
-          </h1>
-          <p className="mt-4 text-white/80 text-lg sm:text-2xl md:text-3xl font-light tracking-tight font-serif italic">
-            Porcelain Countertops &amp; Architectural Vitrified Tiles
           </p>
+          <h1 className="mt-4 text-white/80 text-lg sm:text-2xl md:text-3xl font-light tracking-tight font-serif italic">
+            9 mm porcelain countertops and matching floor tiles
+          </h1>
         </motion.div>
 
         {/* Bottom Bar: Architectural Narrative */}
@@ -65,7 +65,7 @@ export function InCommonHero({
           className="pt-8 border-t border-white/20 max-w-2xl"
         >
           <p className="text-white/85 text-base sm:text-lg leading-relaxed font-light">
-            Monolithic mineral surfaces sculpted for architectural continuity. Unbroken veining flows effortlessly across kitchen island counters, vertical splashbacks, and floor planes, uniting Italian Calacatta, rare Amazonite, and deep volcanic stone.
+            One continuous pattern from the kitchen island, up the backsplash and across the floor. Cut and set by your own tile contractor with standard tools.
           </p>
         </motion.div>
       </div>
