@@ -20,23 +20,33 @@ const SPLITS: readonly Split[] = [
     body: '9 mm porcelain for kitchen islands, perimeter counters, vanities and waterfall edges. Hot pans go straight on it, and red wine wipes off with water.',
     href: '/porcelain-countertops',
     cta: 'See countertop slabs',
-    image: '/catalog/products/kitchen_countertops_hero.jpg',
-    alt: 'Kitchen island with a white veined porcelain countertop and waterfall edge',
+    image: '/catalog/products/wholesale_countertop_slabs.jpg',
+    alt: 'White kitchen with a long veined island countertop and waterfall edge',
     imageFirst: true,
   },
   {
-    eyebrow: 'Floors and walls',
-    title: 'Floor and wall tiles',
-    body: '600×1200 and 600×600 mm tiles pressed in the same glazes as the slabs, so the floor and the backsplash match the counter.',
-    href: '/porcelain-tiles',
-    cta: 'See floor and wall tiles',
-    image: '/catalog/products/backsplash_walltile_hero.jpg',
-    alt: 'Bathroom wall clad floor to ceiling in white veined porcelain tile',
+    eyebrow: 'Kitchen walls and baths',
+    title: 'Backsplash and wall tiles',
+    body: '600×1200 mm wall tiles in the same glazes as the slabs, so the backsplash carries the veining of the counter up the wall.',
+    href: '/backsplash-walltile',
+    cta: 'See backsplash and wall tiles',
+    image: '/catalog/products/wholesale_backsplash_walls.jpg',
+    alt: 'Kitchen with a gold-veined white porcelain backsplash wall behind the range',
     imageFirst: false,
+  },
+  {
+    eyebrow: 'Floors',
+    title: 'Flooring',
+    body: '600×1200 and 600×600 mm floor tiles in high-gloss porcelain, made to match the counters and walls in the same room.',
+    href: '/flooring',
+    cta: 'See flooring',
+    image: '/catalog/products/wholesale_flooring.jpg',
+    alt: 'High-gloss white and gold veined porcelain floor tiles',
+    imageFirst: true,
   },
 ];
 
-/** Countertops and tiles as two alternating image / text rows. */
+/** Countertops, wall tiles and flooring as alternating image / text rows. */
 export function CategorySplits() {
   return (
     <section className="w-full bg-[#F3EFE8]">

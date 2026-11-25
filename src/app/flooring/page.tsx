@@ -10,7 +10,7 @@ export default function FlooringPage() {
   const [isBookCallOpen, setIsBookCallOpen] = useState(false);
   const [modalInitialMaterial, setModalInitialMaterial] = useState('Large Format Porcelain Vitrified Flooring');
   const [modalInitialSqFt, setModalInitialSqFt] = useState(250);
-  const [modalInitialService, setModalInitialService] = useState('Architectural Flooring Consultation');
+  const [modalInitialService, setModalInitialService] = useState('Flooring Consultation');
 
   const handleOpenBookCall = (opts?: { material?: string; sqFt?: number; service?: string }) => {
     if (opts?.material) setModalInitialMaterial(opts.material);
@@ -23,7 +23,7 @@ export default function FlooringPage() {
     handleOpenBookCall({
       material: opts?.material,
       sqFt: opts?.sqFt,
-      service: 'Architectural Flooring Consultation',
+      service: 'Flooring Consultation',
     });
   };
 

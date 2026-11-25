@@ -225,7 +225,7 @@ export function InCommonNav({
                         className="group block py-2.5 px-3 hover:bg-[#1A1A1A]/[0.03] transition-colors"
                       >
                         <span className="text-xs uppercase tracking-[0.18em] font-serif font-medium text-[#1A1A1A] group-hover:text-bronze transition-colors">
-                          Architectural Flooring
+                          Flooring
                         </span>
                       </Link>
                     </div>
@@ -374,7 +374,7 @@ export function InCommonNav({
                   onClick={() => setMobileMenuOpen(false)}
                   className="py-1.5 text-[#4A4642] hover:text-[#1A1A1A] block"
                 >
-                  <span>Architectural Flooring</span>
+                  <span>Flooring</span>
                 </Link>
               </div>
             )}

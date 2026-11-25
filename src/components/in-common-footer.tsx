@@ -202,7 +202,7 @@ export function InCommonFooter({
                 href="/flooring"
                 className="block hover:text-[#1A1A1A] transition-colors"
               >
-                Architectural Flooring
+                Flooring
               </Link>
               <Link
                 href="/porcelain-countertops"
