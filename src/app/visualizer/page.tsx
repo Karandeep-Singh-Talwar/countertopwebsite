@@ -7,11 +7,23 @@ import { InCommonFooter } from '@/components/in-common-footer';
 import { BookCallModal } from '@/components/book-call-modal';
 import { RoomVisualizer } from '@/components/room-visualizer/room-visualizer';
 
-function VisualizerContent() {
-  const searchParams = useSearchParams();
-  const initialMaterial = searchParams.get('material');
-  const initialPreset = searchParams.get('preset');
+interface VisualizerFromParamsProps {
+  onConsultLook: (material: string) => void;
+}
 
+/** Reads ?material= and ?preset= deep links. Only this part waits for the URL, so the page shell still prerenders. */
+function VisualizerFromParams({ onConsultLook }: VisualizerFromParamsProps) {
+  const searchParams = useSearchParams();
+  return (
+    <RoomVisualizer
+      initialMaterial={searchParams.get('material')}
+      initialPreset={searchParams.get('preset')}
+      onConsultLook={onConsultLook}
+    />
+  );
+}
+
+export default function VisualizerPage() {
   const [isBookCallOpen, setIsBookCallOpen] = useState(false);
   const [modalInitialMaterial, setModalInitialMaterial] = useState('Calcatta Extra (600x1200mm Vitrified Porcelain)');
   const [modalInitialSqFt, setModalInitialSqFt] = useState(55);
@@ -47,11 +59,19 @@ function VisualizerContent() {
         </section>
 
         <section className="max-w-[1680px] mx-auto px-6 md:px-12 py-12 md:py-16">
-          <RoomVisualizer
-            initialMaterial={initialMaterial}
-            initialPreset={initialPreset}
-            onConsultLook={(material) => handleOpenBookCall({ material, service: 'Visualizer Room Review' })}
-          />
+          <Suspense
+            fallback={
+              <div className="min-h-[60vh] flex items-center justify-center">
+                <div className="text-xs uppercase tracking-[0.2em] text-[#6C6863] font-mono animate-pulse">
+                  Loading Studio Visualizer...
+                </div>
+              </div>
+            }
+          >
+            <VisualizerFromParams
+              onConsultLook={(material) => handleOpenBookCall({ material, service: 'Visualizer Room Review' })}
+            />
+          </Suspense>
         </section>
       </main>
 
@@ -64,21 +84,5 @@ function VisualizerContent() {
         initialSqFt={modalInitialSqFt}
       />
     </div>
-  );
-}
-
-export default function VisualizerPage() {
-  return (
-    <Suspense
-      fallback={
-        <div className="min-h-screen bg-[#FAF8F5] flex items-center justify-center">
-          <div className="text-xs uppercase tracking-[0.2em] text-[#6C6863] font-mono animate-pulse">
-            Loading Studio Visualizer...
-          </div>
-        </div>
-      }
-    >
-      <VisualizerContent />
-    </Suspense>
   );
 }

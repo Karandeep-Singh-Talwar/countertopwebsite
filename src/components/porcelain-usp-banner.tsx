@@ -233,7 +233,7 @@ export function PorcelainUspBanner({
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 lg:mb-14 gap-6">
             <div>
               <h3 className="text-3xl sm:text-4xl lg:text-[44px] font-serif font-normal text-white tracking-tight leading-[1.18]">
-                Porcelain beside<br />
+                Porcelain beside{' '}<br />
                 <span className="italic font-light text-neutral-200">natural stone</span>
               </h3>
             </div>

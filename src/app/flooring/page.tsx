@@ -4,6 +4,8 @@ import React, { useState } from 'react';
 import { InCommonNav } from '@/components/in-common-nav';
 import { InCommonFooter } from '@/components/in-common-footer';
 import { MaterialsCatalogView } from '@/components/materials-catalog-view';
+import { CategoryFaq } from '@/components/category-faq';
+import { FLOORING_FAQS } from '@/data/category-faqs';
 import { BookCallModal } from '@/components/book-call-modal';
 
 export default function FlooringPage() {
@@ -46,6 +48,7 @@ export default function FlooringPage() {
           onOpenQuoteModal={handleOpenQuoteModal}
           onOpenBookCall={handleOpenBookCall}
         />
+        <CategoryFaq heading="Flooring questions" items={FLOORING_FAQS} />
       </main>
 
       <InCommonFooter

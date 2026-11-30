@@ -10,6 +10,9 @@ import { BookCallModal } from '@/components/book-call-modal';
 import { PORCELAIN_CATALOG, PorcelainMaterial } from '@/data/porcelain-catalog-data';
 import { Calculator, X } from 'lucide-react';
 
+/** Catalog tile names already end in "Tile"; add it only for names that don't. */
+const tileLabel = (name: string) => (/\btiles?$/i.test(name) ? name : `${name} Tile`);
+
 export default function PorcelainTilesPage() {
   const [catalog, setCatalog] = useState<PorcelainMaterial[]>(PORCELAIN_CATALOG);
   const [selectedFormat, setSelectedFormat] = useState<'all' | '600x1200' | '600x600'>('all');
@@ -203,7 +206,7 @@ export default function PorcelainTilesPage() {
                     </div>
 
                     <h3 className="text-2xl sm:text-3xl font-serif font-light tracking-tight text-[#1A1A1A] mb-2 group-hover:text-bronze transition-colors">
-                      {tile.name} Tile
+                      {tileLabel(tile.name)}
                     </h3>
 
                     <p className="text-[14px] leading-relaxed text-[#59534E] font-light line-clamp-2 mb-3">
@@ -300,7 +303,7 @@ export default function PorcelainTilesPage() {
                     <button
                       onClick={() => {
                         setActiveMaterial(null);
-                        handleOpenBookCall({ material: `${activeMaterial.name} Tile`, service: 'Sample Swatch Request' });
+                        handleOpenBookCall({ material: tileLabel(activeMaterial.name), service: 'Sample Swatch Request' });
                       }}
                       className="flex-1 py-3 bg-[#1A1A1A] hover:bg-bronze text-white text-xs uppercase tracking-[0.2em] font-medium transition cursor-pointer"
                     >
@@ -309,7 +312,7 @@ export default function PorcelainTilesPage() {
                     <button
                       onClick={() => {
                         setActiveMaterial(null);
-                        handleOpenBookCall({ material: `${activeMaterial.name} Tile`, service: 'Tile Project Consultation' });
+                        handleOpenBookCall({ material: tileLabel(activeMaterial.name), service: 'Tile Project Consultation' });
                       }}
                       className="flex-1 py-3 border border-[#1A1A1A] text-[#1A1A1A] hover:bg-[#1A1A1A] hover:text-white text-xs uppercase tracking-[0.2em] font-medium transition cursor-pointer"
                     >
